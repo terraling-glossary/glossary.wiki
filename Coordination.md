@@ -21,29 +21,37 @@ Note that *constituency tests involving pronominalization are not reliable* in t
 German *und*-conjunction passes this test because the coordinates and the coordinator (boldfaced in the examples below) can form a constituent. This can be shown using language-specific [constituency tests] such as appearance before the finite verb in a root clause (2-a). *Und*-conjunctions do not always form constituents: Due to an independent syntactic process, conjuncts may appear in the right periphery of the clause (2-b). What matters here is that cases *exist* for which the coordinate structure can be shown to form a constituent.
 
 **(2)** German 
-| a. | | | | | | | | 
-| - | - | - | - | - | - | - | - | 
-| **Die** | **Maria** | **und** | **die** | **Anna** | haben | sich | getroffen. |
-| the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP |
+
+| a. | | | | | | | |  
+| - | - | - | - | - | - | - | - |  
+| **Die** | **Maria** | **und** | **die** | **Anna** | haben | sich | getroffen. |  
+| the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP |  
+
 ‘Maria and Anna met.’
-| b. | | | | | | | | | | | 
-| - | - | - | - | - | - | - | - | - | - | - | 
-| **Die** | **Maria** | **und** | **die** | **Anna** | haben | sich | getroffen | **und** | **der** | **Peter**. |
-| the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP | and | the | Peter |
+
+| b. | | | | | | | | | | |   
+| - | - | - | - | - | - | - | - | - | - | - |   
+| **Die** | **Maria** | **und** | **die** | **Anna** | haben | sich | getroffen | **und** | **der** | **Peter**. |  
+| the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP | and | the | Peter |  
+
 ‘Maria, Anna and Peter met.’
 
 The German comitative construction expressed by the preposition *mit* ‘with’ does not pass this test. Even though the *mit*-phrase can be linearly adjacent to another DP (3-a), the same language-specific test as before can be used to show that these sequences are not constituents (3-b).
 
 **(3)** German
-| a. | | | | | | | | | 
-| - | - | - | - | - | - | - | - | - | 
-| dass | sich | die | Maria | mit | der | Anna | getroffen | hat |
-| that | REFL | the.NOM | Maria | with | the.DAT | Anna | meet.PTCP | have.3SG |
+
+| a. | | | | | | | | |   
+| - | - | - | - | - | - | - | - | - |   
+| dass | sich | die | Maria | mit | der | Anna | getroffen | hat |  
+| that | REFL | the.NOM | Maria | with | the.DAT | Anna | meet.PTCP | have.3SG | 
+
 ‘that Maria and Anna met’
-| b. | | | | | | | | 
-| - | - | - | - | - | - | - | - | 
-| *Die | Maria | mit | der | Anna | hat/haben | sich | getroffen. |
-| the.NOM | Maria | with | the.DAT | Anna | have.3SG/have.3PL | REFL | meet.PTCP |
+
+| b. | | | | | | | |  
+| - | - | - | - | - | - | - | - |  
+| *Die | Maria | mit | der | Anna | hat/haben | sich | getroffen. |  
+| the.NOM | Maria | with | the.DAT | Anna | have.3SG/have.3PL | REFL | meet.PTCP |  
+
 ‘Maria and Anna met.’
 
 ## 1.2 Symmetry wrt. grammatical functions
@@ -145,12 +153,12 @@ If at least one of these two displacement processes exists in the language, and 
 
 English *and*-conjunction exhibits CSC effects with both question movement (12-a) and relativization (12-b), but English *with*-phrases do not, as shown by the following examples (the (a) sentences are from Haspelmath 2007). So *and*-conjunctions could be coordinate structures, but constructions with *with*-phrases are not.
 
-**(12)**
-**a.** *Who did you see Marvin and _? (question movement)
+**(12)**  
+**a.** *Who did you see Marvin and _? (question movement)  
 **b.** *This is the man that I saw Marvin and _. (relativization)
 
-**(13)**
-**a.** Who did you see Marvin with ? (question movement)
+**(13)**  
+**a.** Who did you see Marvin with ? (question movement)  
 **b.** This is the man that I saw Marvin with _. (relativization)
 
 # 2 Irrelevant criteria
