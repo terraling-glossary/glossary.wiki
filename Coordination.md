@@ -64,6 +64,7 @@ The two coordinates must have the same (surface) grammatical function (subject, 
 | - | - | - | - | - | - | - | - | - | - |
 | La | situazione | [AP | meteorologica] | e | [PP | del | traffico] | è | buona |
 | the | situation | | meteorological | and | | of.the | traffic | is | good |  
+
 ‘The weather and traffic condition is good’ (Haspelmath 2007:19)
 
 ## 1.3 Semantic symmetry
