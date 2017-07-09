@@ -67,7 +67,7 @@ German is similar to English in that one wh-phrase must occur in the left periph
 
 Note that in some languages, if multiple wh-phrases are present, all of them have to occur in the peripheral position (5).
 
-| (5) | Bulgarian | | |   
+| (5) | Bulgarian | | | |   
 | - | - | - | - | - |  
 | Kogo | kakvo | e | pital | Ivan? |  
 | whom | what | is | asked | Ivan |  
