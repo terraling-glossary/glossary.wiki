@@ -93,7 +93,9 @@ Some potential coordinate structures give rise to the implication that a certain
 | - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 
 | a. | Die | Anna | und | die | Maria | haben | einen | Kaffee | getrunken. |
 | | the | Anna | and | the | Maria | have.3PL | a | coffee | drink.PTCP |
+
 ‘Anna and Maria had a cup of coffee.’
+
 **b.** Die Maria und die Anna haben einen Kaffee getrunken.
 
 There are some apparent counterexamples – however, all of them involve pronouns or quantification and are therefore subject to the exceptions in (7). For instance,
