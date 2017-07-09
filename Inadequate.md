@@ -1,5 +1,5 @@
 **inadequate** is a property of declarative sentences, relative to situations. It holds of a declarative sentence S in all situations where S cannot be used to adequately capture the facts. This means that S is either **false** in this situation or else that the speaker would feel uneasy to use S as an adequate description of
-the situation, e.g. if use of S is [**infelicitous**]().
+the situation, e.g. if use of S is [**infelicitous**].
 
 ## Example 1
 
