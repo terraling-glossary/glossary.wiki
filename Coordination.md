@@ -1,6 +1,6 @@
-The terms **coordination** and **coordinate structure** refer to constructions in which two or more expressions of the same syntactic category or the same grammatical function, which we call **coordinates**, are combined to form a larger expression. The syntactic category or grammatical function of the larger expression matches that of the coordinates. Coordinate structures may be marked with one or more overt [coordinators](), but this is not required.
+The terms **coordination** and **coordinate structure** refer to constructions in which two or more expressions of the same syntactic category or the same grammatical function, which we call **coordinates**, are combined to form a larger expression. The syntactic category or grammatical function of the larger expression matches that of the coordinates. Coordinate structures may be marked with one or more overt [coordinators], but this is not required.
 
-Four syntactic and semantic criteria for coordination are given below. For our purposes, a given construction counts as coordination if it satisfies *as many of these criteria as can be tested in the language*. It may be that one or more of the criteria cannot be tested. For instance, this is the case if there are no independently motivated tests that tell us whether the putative coordinate structure forms a [constituent](). Similarly, [Coordinate Structure Constraint]() (CSC) effects cannot be tested if the language lacks the relevant kind of syntactic displacement. In such cases, we assume that criteria that cannot be tested do not provide any evidence for or against the presence of coordination.
+Four syntactic and semantic criteria for coordination are given below. For our purposes, a given construction counts as coordination if it satisfies *as many of these criteria as can be tested in the language*. It may be that one or more of the criteria cannot be tested. For instance, this is the case if there are no independently motivated tests that tell us whether the putative coordinate structure forms a [constituent]. Similarly, [Coordinate Structure Constraint] (CSC) effects cannot be tested if the language lacks the relevant kind of syntactic displacement. In such cases, we assume that criteria that cannot be tested do not provide any evidence for or against the presence of coordination.
 
 With the exception of semantic symmetry, our criteria do **not** constrain the **meaning** of coordinate structures.
 
@@ -8,7 +8,7 @@ With the exception of semantic symmetry, our criteria do **not** constrain the *
 
 ## 1.1 Constituent status
 
-All coordinates *can* form a constituent (see [Constituency Tests]()) that includes the [coordinator(s)]() (if any coordinators are present) but excludes any other material.
+All coordinates *can* form a constituent (see [Constituency Tests]) that includes the [coordinator(s)] (if any coordinators are present) but excludes any other material.
 
 A construction also counts as coordination if constituent status is not strictly *required*, as long as it can be shown that the coordinate structure forms a constituent in *some* examples. This is because the constituent status of a coordinate structure may be affected by independent syntactic processes.
 
@@ -18,8 +18,7 @@ Note that *constituency tests involving pronominalization are not reliable* in t
 
 ### Example 
 
-German *und*-conjunction passes this test because the coordinates and the coordinator (boldfaced in the examples below) can form a constituent. This can be shown using
-language-specific [constituency tests]() such as appearance before the finite verb in a root clause (2-a). *Und*-conjunctions do not always form constituents: Due to an independent syntactic process, conjuncts may appear in the right periphery of the clause (2-b). What matters here is that cases *exist* for which the coordinate structure can be shown to form a constituent.
+German *und*-conjunction passes this test because the coordinates and the coordinator (boldfaced in the examples below) can form a constituent. This can be shown using language-specific [constituency tests] such as appearance before the finite verb in a root clause (2-a). *Und*-conjunctions do not always form constituents: Due to an independent syntactic process, conjuncts may appear in the right periphery of the clause (2-b). What matters here is that cases *exist* for which the coordinate structure can be shown to form a constituent.
 
 **(2)** German 
 | a. | | | | | | | | 
@@ -77,7 +76,7 @@ Reversing the order of the coordinates in a coordinate construction generally do
 
 In other words, if reversing the order of two expressions in a sentence changes the truth-conditional meaning of the sentence, and this change is **not** of the kind described in (7), then these two expressions do not form a coordinate structure.
 
-Some potential coordinate structures give rise to the implication that a certain asymmetric relation (e.g. a temporal or causal relation) must hold between the conjuncts. However, such implications do not always reflect asymmetric truth conditions. A good test to determine this is cancellation: If the additional meaning component is [cancellable](), it is probably not truth-conditional.
+Some potential coordinate structures give rise to the implication that a certain asymmetric relation (e.g. a temporal or causal relation) must hold between the conjuncts. However, such implications do not always reflect asymmetric truth conditions. A good test to determine this is cancellation: If the additional meaning component is [cancellable], it is probably not truth-conditional.
 
 ### Example
 
@@ -125,9 +124,9 @@ in (10-a) the pronoun *seine* can be bound by *jeder Typ* ‘every guy’, produ
 
 ## 1.4 Coordinate Structure Constraint
 
-The [Coordinate Structure Constraint]() (CSC) states that certain syntactic displacement processes cannot move constituents out of a coordinate structure. 
+The [Coordinate Structure Constraint] (CSC) states that certain syntactic displacement processes cannot move constituents out of a coordinate structure. 
 
-Here, we only consider two kinds of syntactic displacement: **overt [question movement]()** and **overt [relativization]()**. If neither question formation nor relativization in your language involves (overt) syntactic displacement, or if there are independent restrictions on displacement that make it impossible to test for CSC effects, this criterion cannot be applied.
+Here, we only consider two kinds of syntactic displacement: **overt [question movement]** and **overt [relativization]**. If neither question formation nor relativization in your language involves (overt) syntactic displacement, or if there are independent restrictions on displacement that make it impossible to test for CSC effects, this criterion cannot be applied.
 
 If at least one of these two displacement processes exists in the language, and it can be applied to move a phrase out of a larger constituent, then the larger constituent is not a coordinate structure. Note that the converse of that statement does not always hold: There may be independent constraints on displacement in the language.
 
