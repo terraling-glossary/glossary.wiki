@@ -102,6 +102,7 @@ There are some apparent counterexamples – however, all of them involve pronoun
 in (10-a) the pronoun *seine* can be bound by *jeder Typ* ‘every guy’, producing the interpretation that every guy kissed his own girlfriend. This reading is unavailable in (10-b), which can only mean that a certain unspecified person’s girlfriend kissed every guy. Similarly, the pronoun in (11-a) may be coreferent with the name *Peter* inside the first coordinate, but in (11-b) this reading is unavailable. These examples do **not** constitute evidence against classifying this construction as coordination.
 
 **(10)** German
+
 | **a.** ||||||||  
 | - | - | - | - | - | - | - | - |   
 | Jeder | Typ | und | seine | Freundin | haben | sich | geküsst. |  
@@ -117,7 +118,8 @@ in (10-a) the pronoun *seine* can be bound by *jeder Typ* ‘every guy’, produ
 ‘His girlfriend and each of the guys kissed.’ (no bound reading)
 
 **(11)** German
-| a. |||||||  
+
+| **a.** |||||||  
 | - | - | - | - | - | - | - |  
 | Peters | Freundin | und | er | haben | sich | geküsst. |  
 | Peter’s | girlfriend | and | he | have.3PL | REFL | kiss.PTCP |  
@@ -159,24 +161,28 @@ There are some other criteria which are frequently mentioned in the typological 
 Coordinate structures can trigger plural or dual agreement even if both coordinates are singular. But apparently, comitative sentences without coordination may also show this agreement pattern, as in the following examples from Tera (Afroasiatic, Chadic). According to Stassen (2000:29), the comitative phrase cannot appear in the preverbal subject position, which suggests that this construction fails at least one of our criteria for coordination (constituent status).
 
 **(14)** Tera (data from Stassen 2000:29)
-| a. |||||| 
-| - | - | - | - | - | - |
-| Ali | wà | ɗa | varan | ndə | woy-a |
-| Ali | PF | move | himself | with | boy-the |
+
+| a. ||||||  
+| - | - | - | - | - | - |  
+| Ali | wà | ɗa | varan | ndə | woy-a |  
+| Ali | PF | move | himself | with | boy-the |  
+
 ‘Ali ran away with the boy’
-| b. ||||||| 
-| - | - | - | - | - | - | - |
-| Ali | wà | ɗa | vanda | ndə | woy-a | ku |
-| Ali | PF | move | themselves | with | boy-the | PL |
+
+| b. |||||||  
+| - | - | - | - | - | - | - |  
+| Ali | wà | ɗa | vanda | ndə | woy-a | ku |  
+| Ali | PF | move | themselves | with | boy-the | PL |  
+
 ‘Ali and the boy ran away’
 
 Therefore, we do not consider non-singular agreement to be a reliable test for coordination in the sense defined above.
 
-1. **Presence of overt coordinators**
+2. **Presence of overt coordinators**
 
-1. **Number of occurrences of overt coordinators**
+3. **Number of occurrences of overt coordinators**
 
-1. **Homonymy with comitative markers** 
+4. **Homonymy with comitative markers** 
 Comitative constructions are a common source for the grammaticalization of coordinators. In many languages, the coordinator is homophonous with a comitative marker, and the syntax of coordinate constructions may reflect their comitative origin. It is therefore not always obvious whether we are dealing with a grammaticalized coordinate construction. However, we assume (unlike e.g. Stassen 2000) that this kind of homophony by itself does not tell us anything about whether or not a certain construction should be classified as coordination.
 
 # 3 Examples of borderline cases
