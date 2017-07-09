@@ -1,18 +1,16 @@
-Basic overt wh-movement
-
 **Basic overt wh-movement** is a form of syntactic displacement that affects so-called wh-phrases. A **wh-phrase** is a constituent that can be used to form [information-seeking constituent questions] and that is replaced with material providing new information in declarative sentences that are possible answers for the question.
 
 For instance, *who* is a wh-phrase because it can be used in information-seeking constituent questions like (1-a) and is replaced with a constituent providing new information in possible answers to (1-a), e.g. with *Mary* in (1-b).
 
-**(1)**
-**a.** Who did John see?
+**(1)**  
+**a.** Who did John see?  
 **b.** John saw Mary.
 
 (2-a) contains the wh-phrases *who* and *which book*. In (2-b), which is a possible answer for (2-a), *who* is replaced with a constituent providing new information. No such replacement is possible for *which book*, but *which book* can be independently shown to be a wh-phrase using examples like (2-c).
 
-**(2)**
-**a.** Who knows which book John is reading?
-**b.** I know which book John is reading.
+**(2)**  
+**a.** Who knows which book John is reading?  
+**b.** I know which book John is reading.  
 **c.** Which book is John reading?
 
 A language has **basic overt wh-movement** if the following three criteria are all satisfied. 
@@ -28,43 +26,52 @@ In some or even all information-seeking constituent questions, one or more wh-ph
 
 In information-seeking constituent questions in English, one wh-phrase occurs in a left-peripheral position regardless of its grammatical function. In particular, direct objects (3-b) and indirect objects (3-c) may be in this position even though they cannot occur there in the declarative counterpart of (3-a-c) which would be uttered in a neutral context, (3-d). So, wh-phrases in English satisfy case (a) of this criterion. 
 
-**(3)** 
-**a.** Who gave a book to Mary?
-**b.** What did John give to Mary?
-**c.** Who did John give a book to?
+**(3)**  
+**a.** Who gave a book to Mary?  
+**b.** What did John give to Mary?  
+**c.** Who did John give a book to?  
 **d.** John gave the book to Mary.
 
 German is similar to English in that one wh-phrase must occur in the left periphery (4-a). For instance, (4-a) is an information-seeking constituent question, whereas
 (4-b) is not (but is grammatical as an echo question). The object can also occur in the left-peripheral position in declarative clauses that can be used in neutral contexts (4-c), but unlike in constituent questions, this is optional (4-d). So, German satisfies case (b) of this criterion.
 
 **(4)** German
-| a. | | | | | 
-| - | - | - | - | - |
-| Was | hast | du | heute | gelesen? |
-| what | have.2SG | you | today | read.PTCP |
+
+| a. | | | | |  
+| - | - | - | - | - |  
+| Was | hast | du | heute | gelesen? |  
+| what | have.2SG | you | today | read.PTCP | 
+
 ‘What did you read today?’
-| b. | | | | | 
-| - | - | - | - | - |
-| Du | hast | heute | WAS | gelesen? |
-| you | have.2SG | today | what | read.PTCP |
+
+| b. | | | | |  
+| - | - | - | - | - |  
+| Du | hast | heute | WAS | gelesen? |  
+| you | have.2SG | today | what | read.PTCP | 
+
 ‘You read what today?’
-| c. | | | | | | 
-| - | - | - | - | - | - | 
-| Dieses | Linguistikbuch | habe | ich | heute | gelesen. |
-| this | linguistics-book | have.1SG | I | today | read.PTCP |
+
+| c. | | | | | |   
+| - | - | - | - | - | - |   
+| Dieses | Linguistikbuch | habe | ich | heute | gelesen. |  
+| this | linguistics-book | have.1SG | I | today | read.PTCP |  
+
 ‘I read this linguistics book today.’
-| d. | | | | | | 
-| - | - | - | - | - | - | 
-| Ich | habe | heute | dieses | Linguistikbuch | gelesen. |
-| I | have.1SG | today | this | linguistics-book | read.PTCP |
+
+| d. | | | | | |  
+| - | - | - | - | - | - |   
+| Ich | habe | heute | dieses | Linguistikbuch | gelesen. |  
+| I | have.1SG | today | this | linguistics-book | read.PTCP |  
+
 ‘I read this linguistics book today.’
 
 Note that in some languages, if multiple wh-phrases are present, all of them have to occur in the peripheral position (5).
 
-| (5) | Bulgarian |
-| - | - | - | - | - |
-| Kogo | kakvo | e | pital | Ivan? |
-| whom | what | is | asked | Ivan |
+| (5) | Bulgarian |  
+| - | - | - | - | - |  
+| Kogo | kakvo | e | pital | Ivan? |  
+| whom | what | is | asked | Ivan |  
+
 ‘Whom did Ivan ask what?’ (Bošković 2002:366)
 
 ## 2. Gaps vs. resumption 
