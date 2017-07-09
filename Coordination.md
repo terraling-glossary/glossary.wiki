@@ -53,13 +53,13 @@ The two coordinates must have the same (surface) grammatical function (subject, 
 
 ### Examples
 
-**1.** English *and*-coordination satisfies this criterion, as in (4), where the boldfaced proper names are both parts of the subject. This is not the case in (5) despite the similarity in meaning. So the proper names in (4) could form a coordinate structure, but those in (5) cannot.
+1. English *and*-coordination satisfies this criterion, as in (4), where the boldfaced proper names are both parts of the subject. This is not the case in (5) despite the similarity in meaning. So the proper names in (4) could form a coordinate structure, but those in (5) cannot.
 
 **(4)** **Jane** and **Mary** meet every week.
 
 **(5)** **Jane** meets **Mary** every week.
 
-**2.** Coordination of different syntactic categories may be possible, as in the following Italian example involving the coordinator *e*. This construction does not necessarily violate the symmetry criterion, since the coordinates both modify the NP and can therefore be said to have the same grammatical function.
+1. Coordination of different syntactic categories may be possible, as in the following Italian example involving the coordinator *e*. This construction does not necessarily violate the symmetry criterion, since the coordinates both modify the NP and can therefore be said to have the same grammatical function.
 
 | (6) | Italian | | | | | | | | | 
 | - | - | - | - | - | - | - | - | - | - |
