@@ -72,7 +72,9 @@ The two coordinates must have the same (surface) grammatical function (subject, 
 Reversing the order of the coordinates in a coordinate construction generally does not change the truth conditions. By “generally” we mean that observable truth-conditional differences are only found in the following classes of sentences:
 
 **(7)**
-**a.** Sentences in which one coordinate contains a pro-form and changing the order of the conjuncts affects the antecedence or binding possibilities for that proform.
+
+**a.** Sentences in which one coordinate contains a pro-form and changing the order of the conjuncts affects the antecedence or binding possibilities for that pro-form.
+
 **b.** Sentences in which the coordinates contain non-referential expressions and changing the order of the conjuncts affects their scope relations.
 
 In other words, if reversing the order of two expressions in a sentence changes the truth-conditional meaning of the sentence, and this change is **not** of the kind described in (7), then these two expressions do not form a coordinate structure.
