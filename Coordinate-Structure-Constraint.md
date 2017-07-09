@@ -38,7 +38,7 @@ CSC effects (or the lack of such effects) may be obscured by other constraints o
 
 | (9) | German | | | | | | | | | | | |   
 | - | - | - | - | - |  - | - | - | - | - | - | - | - |  
-| *Welchem | Mann | hast | du | [[PP | mit | der | Anna] | und | [PP | mit | __ | gesprochen]]? |  
+| *Welchem | Mann | hast | du | [\[PP | mit | der | Anna] | und | [PP | mit | __ | gesprochen]]? |  
 | which.DAT | man | have.2SG | you | | with | the.DAT | Anna | and | | with | | speak.PTCP |  
 
 intended: ‘Which man is such that you spoke to Anna and to him?’
