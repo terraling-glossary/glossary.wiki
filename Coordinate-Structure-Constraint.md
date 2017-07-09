@@ -12,7 +12,7 @@ For instance, in (2) it is impossible to move either of the conjuncts *John* and
 
 # Using the CSC as a test for coordination
 
-In languages in which the relevant kind of syntactic displacement can be clearly diagnosed, the CSC can be used to distinguish between [coordination] (in a syntactic sense) and other constructions with similar meanings. As an example, the ungrammaticality of (4) shows that English *and*-coordination is subject to the Coordinate Structure Constraint. Question movement and relativization of phrases conjoined with *and* is ungrammatical. The examples in (4) suggest that the bracketed string in (5), a structurally analogous example without displacement, is a coordinate structure.
+In languages in which the relevant kind of syntactic displacement can be clearly diagnosed, the CSC can be used to distinguish between [coordination](../wiki/Coordination) (in a syntactic sense) and other constructions with similar meanings. As an example, the ungrammaticality of (4) shows that English *and*-coordination is subject to the Coordinate Structure Constraint. Question movement and relativization of phrases conjoined with *and* is ungrammatical. The examples in (4) suggest that the bracketed string in (5), a structurally analogous example without displacement, is a coordinate structure.
 
 **(4)**  
 **a.** *Which man did he see [John and __]? (question movement)   
