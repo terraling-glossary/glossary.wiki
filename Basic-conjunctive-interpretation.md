@@ -76,9 +76,9 @@ If the conjunctive expression (labelled ‘C’ in the examples) contains two in
 *If the conjunctive expression occurs with a one-place predicate P of individuals, the resulting expression is **inadequate in all situations where none of (a) – (c)
 hold**.*
 
-* a. A has the property expressed by P and B has the property expressed by P.
-* b. A and B together have the property P.
-* c.  A and B between them have the property P. (I.e. A’s property and B’s property ‘add up’ to the property expressed by C.)
+* (a) A has the property expressed by P and B has the property expressed by P.
+* (b) A and B together have the property P.
+* (c)  A and B between them have the property P. (I.e. A’s property and B’s property ‘add up’ to the property expressed by C.)
 
 ## Examples
 
