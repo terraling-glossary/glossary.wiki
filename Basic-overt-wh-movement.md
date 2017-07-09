@@ -67,7 +67,7 @@ German is similar to English in that one wh-phrase must occur in the left periph
 
 Note that in some languages, if multiple wh-phrases are present, all of them have to occur in the peripheral position (5).
 
-| (5) | Bulgarian |  
+| (5) | Bulgarian | | |   
 | - | - | - | - | - |  
 | Kogo | kakvo | e | pital | Ivan? |  
 | whom | what | is | asked | Ivan |  
@@ -79,20 +79,21 @@ Note that in some languages, if multiple wh-phrases are present, all of them hav
 Displacement of wh-phrases into a peripheral position only counts as basic overt wh-movement if it creates a **gap**. This means that information-seeking constituent questions do not contain an additional overt marker in a position where the counterpart of the wh-phrase would occur in a declarative clause. For instance, in a constituent question with an object wh-phrase like (6-b), the position after the verb, which is occupied by the object in a declarative clause (e.g. *Mary* in (6-a)) is empty. Structures with a pronoun in this position such as (6-c), and sentences in which the wh-phrase is copied as in (6-d), would not count as examples of basic overt wh-movement even if they were grammatical.
 
 **(6)**
-**a.** John saw Mary.
-**b.** Who did John see __?
-**c.** *Who did John see her?
-**d.** *Who did John see who?
+**a.** John saw Mary.  
+**b.** Who did John see __?  
+**c.** *Who did John see her?  
+**d.** *Who did John see who?  
 
 ### Examples
 
 In Irish, the wh-phrase can be doubled by a resumptive pronoun, as shown in (7) (McCloskey 2006). The resumptive pronoun appears in a syntactic position where the counterpart of the wh-phrase in a declarative sentence would occur (for instance the object position of the preposition ‘with’ in (7)). Since there is no gap in this
 position, (7) is not an instance of basic overt wh-movement. (In some languages, the distribution of resumptive pronouns has certain properties in common with wh-movement, but such structures do not count as wh-movement for the purposes of this definition.)
 
-| (7) | Irish | | | | | 
-| - | - | - | - | - | - |
-| Céacu | fear | ar | labhair | tú | leis? |
+| (7) | Irish | | | | |  
+| - | - | - | - | - | - |  
+| Céacu | fear | ar | labhair | tú | leis? |  
 | which-of-two | man | COMP | spoke | you | with.3SG.MASC |
+
 ‘Which man did you talk to?’ (McCloskey 2006:96)
 
 ## 3. Island sensitivity 
@@ -102,23 +103,23 @@ Displacement of wh-phrases in a given language only counts as wh-movement if at 
 One type of island-violating displacement that is ruled out in many languages is displacement of a wh-phrase from a clause contained in a DP to a position outside
 that DP. Abstractly, this means that the wh-phrase occurs outside the DP (8-a), but in a declarative clause uttered in a neutral context, the expression X corresponding to the wh-phrase would be inside the embedded clause (8-b).
 
-**(8)**
-**a.** *constituent question: [S ... wh-phrase ... [DP . . [S ... ] ... ] ... ]
+**(8)**  
+**a.** *constituent question: [S ... wh-phrase ... [DP . . [S ... ] ... ] ... ]  
 **b.** declarative counterpart: [S ... [DP ... [S ... X ... ] ... ] ... ]
 
 The ungrammaticality of (9-a), which has the structure sketched in (8-a), shows that displacement of wh-phrases in English exhibits an island effect. The declarative
 counterparts of the ungrammatical question (9-a) would be sentences like (9-b) where *that man*, the counterpart of the wh-phrase, occurs inside the embedded clause.
 
-**(9)**
-a. *Which man did you hear [DP the rumor [S that my dog bit __]]? (Szabolcsi 2006)
+**(9)**  
+a. *Which man did you hear [DP the rumor [S that my dog bit __]]? (Szabolcsi 2006)  
 b. You heard [DP the rumor [S that my dog bit that man]].
 
 Since some island effects are not universal, the lack of a specific island effect for wh-phrases in a certain language is not sufficient to conclude that the language lacks wh-movement. For instance, in Bulgarian, structures of the type (8) are grammatical, as (10) shows.
 
-| (10) | Bulgarian | | | | | | | | | | 
-| - | - | - | - | - | - | - | - | - | - | - | 
-| ?Koj | senator | koja | kniga | otreče | mălvata | če | iska | da | zabrani | __? |
-| which | senator | which | book | denied | the-rumor | that | wanted | to | ban | |
+| (10) | Bulgarian | | | | | | | | | |   
+| - | - | - | - | - | - | - | - | - | - | - |   
+| ?Koj | senator | koja | kniga | otreče | mălvata | če | iska | da | zabrani | __? |  
+| which | senator | which | book | denied | the-rumor | that | wanted | to | ban | |  
 ‘Which senator denied the rumor that he wanted to ban which book?’ (Richards 2001:9)
 
 However, displacement of wh-phrases in Bulgarian could still count as basic overt wh-movement if it can be shown that it is subject to some other island effect.
