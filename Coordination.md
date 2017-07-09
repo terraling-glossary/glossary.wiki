@@ -22,15 +22,13 @@ German *und*-conjunction passes this test because the coordinates and the coordi
 language-specific [constituency tests] such as appearance before the finite verb in a root clause (2-a). *Und*-conjunctions do not always form constituents: Due to an independent syntactic process, conjuncts may appear in the right periphery of the clause (2-b). What matters here is that cases *exist* for which the coordinate structure can be shown to form a constituent.
 
 **(2)** German 
-| a. | | | | | | | | 
-| - | - | - | - | - | - | - | - | 
-| **Die** | **Maria** | **und** | **die** | **Anna** | haben | sich | getroffen. |
-| the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP |
+**a.** 
+**Die** **Maria** **und** **die** **Anna** haben sich getroffen.
+the Maria and the Anna have.3PL REFL meet.PTCP
 ‘Maria and Anna met.’
-| b. | | | | | | | | | | | 
-| - | - | - | - | - | - | - | - | - | - | - | 
-| **Die** | **Maria** | **und** | **die** | **Anna** | haben | sich | getroffen | **und** | **der** | **Peter**. |
-| the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP | and | the | Peter |
+**b. **
+**Die** **Maria** **und** **die** **Anna** haben sich getroffen **und** **der** **Peter**.
+the Maria and the Anna have.3PL REFL meet.PTCP and the Peter
 ‘Maria, Anna and Peter met.’
 
 The German comitative construction expressed by the preposition *mit* ‘with’ does not pass this test. Even though the *mit*-phrase can be linearly adjacent to another DP (3-a), the same language-specific test as before can be used to show that these sequences are not constituents (3-b).
