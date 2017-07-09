@@ -194,15 +194,19 @@ Gil (1991) claims that Maricopa (Cochimí-Yuman) lacks NP coordination. Maricopa
 One strategy involves subordination under clause-embedding verbs that are loosely related to coordination in meaning, as in (15).
 
 **(15)** Maricopa (Gil 1991:104)
-| a. | | | | 
-| - | - | - | - | 
-| Johnš | Bill | uðaavk | vˀaawuum |
-| John-NOM | Bill-ACC | 3-accompany-SG-SS | 3-come-PL-FUT |
+
+| a. | | | |  
+| - | - | - | - |   
+| Johnš | Bill | uðaavk | vˀaawuum |  
+| John-NOM | Bill-ACC | 3-accompany-SG-SS | 3-come-PL-FUT |  
+
 ‘John and Bill will come’
-| b. | | | | 
-| - | - | - | - |
-| Johnš | Bill | uðaavm | ñiˀyuuk |
-| John-NOM | Bill-ACC | 3-accompany-SG-DS | PL:OBJ-1-see-SG-REAL |
+
+| b. | | | |   
+| - | - | - | - |  
+| Johnš | Bill | uðaavm | ñiˀyuuk |  
+| John-NOM | Bill-ACC | 3-accompany-SG-DS | PL:OBJ-1-see-SG-REAL |  
+
 ‘I saw John and Bill’
 
 In (15), *Johnš* and *Bill* are subject and object of the embedded verb, respectively (Gil 1991:104). So, this strategy does not count as coordination by our definition because it is not symmetric wrt. grammatical functions. Our first criterion, constituent status, is also violated, as Gil (1991:104) argues.
@@ -210,15 +214,19 @@ In (15), *Johnš* and *Bill* are subject and object of the embedded verb, respec
 The second strategy Gil discusses “involves the bare concatenation of the two NPs” (Gil 1991:99), as in (16).
 
 **(16)** Maricopa (Gil 1991:99)
-| a. | | | 
-| - | - | - | 
-| Johnš | Billš | vˀaawuum |
-| John-NOM | Bill-NOM | 3-come-PL-FUT |
+
+| a. | | |  
+| - | - | - |   
+| Johnš | Billš | vˀaawuum |  
+| John-NOM | Bill-NOM | 3-come-PL-FUT |  
+
 ‘John and Bill will come’
-| b. | | | 
-| - | - | - | 
-| John | Bill | ñiˀyuuk |
-| John-ACC | Bill-ACC | PL:OBJ-1-see-SG-REAL |
+
+| b. | | |  
+| - | - | - |  
+| John | Bill | ñiˀyuuk |  
+| John-ACC | Bill-ACC | PL:OBJ-1-see-SG-REAL |  
+
 ‘I saw John and Bill’
 
 Gil argues that the sequences of two NPs in examples like (16) cannot be shown to form a constituent. However, he does not provide any evidence *against* constituent status of these sequences, either. (For our purposes, considerations of “simplicity” are not sufficient to conclude that the juxtaposed NPs do not form a constituent.) So, in the absence of further information, our constituency criterion cannot be applied.
@@ -246,6 +254,7 @@ Comitative coordination is also symmetric wrt. grammatical functions. For instan
 | - | - | - | - | - | - | - | - |   
 | Prorobotav | celyj | den’, | Anna | s | Petej | pošli | domoj. |  
 | having-worked | whole | day | Anna-NOM | with | Peter-INSTR | went-PL | home |  
+
 ‘Having worked all day, Anna and Peter went home.’ (→ Anna and Peter worked all day.)
 
 | b. | | | | | | | |  
