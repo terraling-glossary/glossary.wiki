@@ -120,6 +120,7 @@ Since some island effects are not universal, the lack of a specific island effec
 | - | - | - | - | - | - | - | - | - | - | - |   
 | ?Koj | senator | koja | kniga | otreče | mălvata | če | iska | da | zabrani | __? |  
 | which | senator | which | book | denied | the-rumor | that | wanted | to | ban | |  
+
 ‘Which senator denied the rumor that he wanted to ban which book?’ (Richards 2001:9)
 
 However, displacement of wh-phrases in Bulgarian could still count as basic overt wh-movement if it can be shown that it is subject to some other island effect.
