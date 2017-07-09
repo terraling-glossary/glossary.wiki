@@ -231,24 +231,28 @@ Unlike Gil (whose notion of coordination is different from ours) we would classi
 
 Russian (Indo-European; East Slavic) has a construction which McNally (1993) calls “comitative coordination”. It contains the comitative marker *s*, which marks its argument with instrumental case, but its syntax resembles that of coordination in some respects – in particular, the comitative marker seems to link two phrases of the same category (NP) which form a constituent, as in (17). Unlike normal comitatives, these structures trigger plural agreement on the verb.
 
-| (17) | Russian | | | | 
-| - | - | - | - | - |
-| Anna | s | Petej | napisali | pis’mo |
-| Anna-NOM | with | Peter-INSTR | wrote-PL | letter |
+| (17) | Russian | | | |   
+| - | - | - | - | - |  
+| Anna | s | Petej | napisali | pis’mo |  
+| Anna-NOM | with | Peter-INSTR | wrote-PL | letter |  
+
 ‘Anna and Peter wrote a letter.’ (McNally 1993:347)
 
 Comitative coordination is also symmetric wrt. grammatical functions. For instance, if the comitative coordination appears in subject position, as in (18-a), the *s*-phrase has subject-like properties. In (18-a), both coordinates are able to control the subject of a participle phrase, which is typically a property of subjects in Russian (McNally 1993). In (18-b), an ordinary comitative, the *s*-phrase cannot be a controller, which suggests it is not a subject.
 
 **(18)** Russian (McNally 1993:355)
-| a. | | | | | | | | 
-| - | - | - | - | - | - | - | - | 
-| Prorobotav | celyj | den’, | Anna | s | Petej | pošli | domoj. |
-| having-worked | whole | day | Anna-NOM | with | Peter-INSTR | went-PL | home |
+
+| a. | | | | | | | |   
+| - | - | - | - | - | - | - | - |   
+| Prorobotav | celyj | den’, | Anna | s | Petej | pošli | domoj. |  
+| having-worked | whole | day | Anna-NOM | with | Peter-INSTR | went-PL | home |  
 ‘Having worked all day, Anna and Peter went home.’ (→ Anna and Peter worked all day.)
-| b. | | | | | | | | 
-| - | - | - | - | - | - | - | - | 
-| Prorobotav | celyj | den’, | Anna | pošla | domoj | s | Petej. |
-| having-worked | whole | day | Anna-NOM | went-F.SG | home | with | Peter-INSTR |
+
+| b. | | | | | | | |  
+| - | - | - | - | - | - | - | - |   
+| Prorobotav | celyj | den’, | Anna | pošla | domoj | s | Petej. |  
+| having-worked | whole | day | Anna-NOM | went-F.SG | home | with | Peter-INSTR |  
+
 ‘Having worked all day, Anna went home with Peter.’ (→ Anna worked all day.) 
 
 Therefore, the ordinary comitative, (18-b), is not a coordinate structure since it does not require symmetry wrt. grammatical functions. Comitative coordination, (18-a), on the other hand, passes this criterion. This contrast shows that case asymmetries in a putative coordinate structure are not sufficient to conclude that we are not dealing with coordination.
@@ -258,15 +262,19 @@ McNally (1993) explicitly proposes a symmetric semantics for comitative coordina
 The last remaining criterion is the Coordinate Structure Constraint. Comitative coordination is subject to the CSC (19), cf. McNally 1993.
 
 **(19)** Russian (Haspelmath 2007:30)
-| a. | | | | 
-| - | - | - | - | 
-| Maša | s | Kostej | prišli. |
-| Maša | with | Kostja.INSTR | come.PST.PL |
+
+| a. | | | |  
+| - | - | - | - |  
+| Maša | s | Kostej | prišli. |  
+| Maša | with | Kostja.INSTR | come.PST.PL |  
+
 ‘Maša and Kostja came.’
+
 | b. | | | |  
-| - | - | - | - | 
-| *Kto | s | Kostej | prišli? |
-| who | with | Kostja.INSTR | come.PST.PL |
+| - | - | - | - |   
+| *Kto | s | Kostej | prišli? |  
+| who | with | Kostja.INSTR | come.PST.PL |  
+
 ‘Who and Kostja came?’
 
 # References
