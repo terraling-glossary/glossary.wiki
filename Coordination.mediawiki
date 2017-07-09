@@ -1,5 +1,3 @@
-Coordination
-
 The terms '''coordination''' and '''coordinate structure''' refer to constructions in which two or more expressions of the same syntactic category or the same grammatical function, which we call '''coordinates''', are combined to form a larger expression. The syntactic category or grammatical function of the larger expression matches that of the coordinates. Coordinate structures may be marked with one or more overt [[|coordinators]], but this is not required.
 
 Four syntactic and semantic criteria for coordination are given below. For our purposes, a given construction counts as coordination if it satisfies ''as many of these criteria as can be tested in the language''. It may be that one or more of the criteria cannot be tested. For instance, this is the case if there are no independently motivated tests that tell us whether the putative coordinate structure forms a [[|constituent]]. Similarly, [[|Coordinate Structure Constraint]] (CSC) effects cannot be tested if the language lacks the relevant kind of syntactic displacement. In such cases, we assume that criteria that cannot be tested do not provide any evidence for or against the presence of coordination.
@@ -21,6 +19,9 @@ Note that ''constituency tests involving pronominalization are not reliable'' in
 === Example ===
 
 German ''und''-conjunction passes this test because the coordinates and the coordinator (boldfaced in the examples below) can form a constituent. This can be shown using language-specific [[|constituency tests]] such as appearance before the finite verb in a root clause (2-a). ''Und''-conjunctions do not always form constituents: Due to an independent syntactic process, conjuncts may appear in the right periphery of the clause (2-b). What matters here is that cases ''exist'' for which the coordinate structure can be shown to form a constituent.
+
+{|- | a | b |
+|- | c | d |}
 
 '''(2)''' German | a. | | | | | | | | | - | - | - | - | - | - | - | - | | '''Die''' | '''Maria''' | '''und''' | '''die''' | '''Anna''' | haben | sich | getroffen. | | the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP | ‘Maria and Anna met.’ | b. | | | | | | | | | | | | - | - | - | - | - | - | - | - | - | - | - | | '''Die''' | '''Maria''' | '''und''' | '''die''' | '''Anna''' | haben | sich | getroffen | '''und''' | '''der''' | '''Peter'''. | | the | Maria | and | the | Anna | have.3PL | REFL | meet.PTCP | and | the | Peter | ‘Maria, Anna and Peter met.’
 
