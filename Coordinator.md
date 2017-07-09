@@ -8,18 +8,21 @@ The boldfaced items in the following examples are coordinators. We do not distin
 | - | - | - | - | - |
 | János | **is** | Mari | **is** | táncolt. |
 | John | COORD | Mary | COORD | danced |
+
 ‘John and Mary danced.’ (Szabolcsi 2015:164)
 
 | (3) | Homeric Greek | | | 
 | - | - | - | - |
 | Atreídēs | **te** | **kaì** | Akhilleús |
 | Atreus’s.son | COORD | COORD | Achilles |
+
 ‘Atreus’s son and Achilles’ (Haspelmath 2007:11)
 
 | (4) | Latin | | |
 | - | - | - | - | 
 | [bon-ī | puer-ī] | [bon-ae-**que** | puell-ae] |
 | good-NOM.PL | boy-NOM.PL | good-NOM.PL-COORD | girl-NOM.PL |
+
 ‘good boys and good girls’ (Embick & Noyer 2001:575)
 
 # References
