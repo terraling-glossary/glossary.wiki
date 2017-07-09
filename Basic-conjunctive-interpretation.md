@@ -72,6 +72,7 @@ John [*C* [*A* smoked] or [*B* danced] ].
 If the conjunctive expression (labelled ‘C’ in the examples) contains two individual-denoting expressions A, B (i.e. proper names of individuals or other phrases that refer to individuals), then it has a **basic conjunctive interpretation** if and only if the following holds: 
 
 *If the conjunctive expression occurs with a one-place predicate P of individuals, the resulting expression is true in each situation where (a) holds or true in each situation where (b) holds or true in each situation where (c) holds. (It can also be true in more than one of the situation types (a) – (c).)* 
+
 *If the conjunctive expression occurs with a one-place predicate P of individuals, the resulting expression is **inadequate in all situations where none of (a) – (c)
 hold**.*
 
