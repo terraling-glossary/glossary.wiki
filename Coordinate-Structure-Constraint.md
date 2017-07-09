@@ -1,4 +1,4 @@
-The **Coordinate Structure Constraint** (CSC, cf. Ross 1986 [1967], Williams 1977) states that certain syntactic displacement (movement) processes, such as question movement and relativization, cannot move coordinates of a [coordinate structure](../Coordination) or subparts of such coordinates out of the coordinate structure.
+The **Coordinate Structure Constraint** (CSC, cf. Ross 1986 [1967], Williams 1977) states that certain syntactic displacement (movement) processes, such as question movement and relativization, cannot move coordinates of a [coordinate structure](../wiki/Coordination) or subparts of such coordinates out of the coordinate structure.
 
 More precisely, if *A* in a structure of the form (1) is a coordinate structure and *B1*, *B2*, ... , *Bn* are the coordinates, none of *B1*, *B2*, ..., *Bn* can be moved to a position outside of *A*. It is also impossible to move a subconstituent of any of *B1*, *B2, ..., *Bn* to a position outside of *A*.
 
