@@ -32,7 +32,7 @@ There is a well-known **exception** to the Coordinate Structure Constraint: If e
 
 An example is given in (8). Here both VP1 and VP2 contain gaps created by relativization, i.e. there is a dependency between *the book* and a position in VP1 *as well as* a dependency between *the book* and a position in VP2. So, in order to apply the Coordinate Structure Constraint as a test, it is important to use examples in which displacement creates a gap in only one coordinate.
 
-**(8)** This is the book I [[VP1 read __ last week] and [VP2 wanted to tell you about __]].
+**(8)** This is the book I [\[VP1 read __ last week] and [VP2 wanted to tell you about __]].
 
 CSC effects (or the lack of such effects) may be obscured by other constraints on syntactic displacement in the given language. For instance, the German example in (9), in which a noun phrase is moved from the bracketed coordinate structure, is ungrammatical. Superficially, this seems to show that PP coordination in German is subject to the CSC. However, it turns out that German generally disallows movement of the object of a preposition, i.e. (10) is also bad even though it does not involve coordination. So (9) does not tell us anything about CSC effects.
 
