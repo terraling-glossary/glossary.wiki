@@ -11,7 +11,7 @@
 
 If the conjunctive expression (labelled ‘C’ in the examples) contains two matrix declarative sentences A, B, then this conjunctive expression has a basic conjunctive interpretation if and only if the following holds: 
 
-*The resulting sentence is true in all situations where both A and B are true and [inadequate] in all situations where both A or B are [inadequate] or one of A and B is [inadequate].*
+*The resulting sentence is true in all situations where both A and B are true and [inadequate](../wiki/Inadequate) in all situations where both A or B are [inadequate](../wiki/Inadequate) or one of A and B is [inadequate](../wiki/Inadequate).*
 
 ## Examples
 
@@ -45,7 +45,7 @@ If the conjunctive expression (labelled ‘C’ in the examples) contains two pr
 
 *If all argument slots of the conjunctive expression are filled by singular, non-collective proper names (e.g. Mary), the resulting expression is true in each situation where both combining A with all its arguments and combining B with all its arguments yields a true statement.* 
 
-*If all argument slots of the conjunctive expression are filled by singular, non-collective proper names, the resulting expression is [inadequate] in each situation where combining one or both of A and B with all its arguments yields [inadequate] statements.*
+*If all argument slots of the conjunctive expression are filled by singular, non-collective proper names, the resulting expression is [inadequate](../wiki/Inadequate) in each situation where combining one or both of A and B with all its arguments yields [inadequate](../wiki/Inadequate) statements.*
 
 ## Examples
 
@@ -57,7 +57,7 @@ Consider Situation Set II:
 | SITUATION 2 | John smoked. John did not dance. |
 | SITUATION 3 | John did not smoke. John did not dance. |
 
-The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situation 1 and [inadequate] in situations 2 and 3.
+The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situation 1 and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
 **(5)** John smoked and danced.  
 John [*C* [*A* smoked] and [*B* danced] ].
@@ -90,7 +90,7 @@ Consider Situation Set III:
 | SITUATION 2 | Mary is blond. John is brunette. |
 | SITUATION 3 | Mary is brunette. John is brunette. |
 
-The conjunctive expression in (7) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate] in situations 2 and 3.
+The conjunctive expression in (7) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
 **(7)** Mary and John are blond.  
 [*C* [*A* Mary ] and [*B* John ]] are blond.
@@ -108,7 +108,7 @@ Now consider Situation Set IV:
 | SITUATION 2 | Mary met with Sue in the park. John stayed at home. |
 | SITUATION 3 | Mary stayed at home. John stayed at home. |
 
-The conjunctive expression in (9) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate] in situations 2 and 3.
+The conjunctive expression in (9) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
 **(9)**
 [C [A Mary ] and [B John ]] met in the park.
@@ -123,12 +123,12 @@ Now consider Situation Set V:
 | SITUATION 4 | Mary earned 1000 euros. John, who does not know Mary, didn’t earn anything. |
 | SITUATION 5 | Mary earned 500 euros. John earned 200 euros. |
 
-The conjunctive expression in (10) has a **basic conjunctive interpretation**. It is true in situations 1, 2 and 3 in (11), and [inadequate] in situations 4 and 5.
+The conjunctive expression in (10) has a **basic conjunctive interpretation**. It is true in situations 1, 2 and 3 in (11), and [inadequate](../wiki/Inadequate) in situations 4 and 5.
 
 **(10)** Mary and John earned 1000 euros.  
 [*C* [*A* Mary ] and [*B* John ]] earned 1000 euros.
 
-The conjunctive expression in (11) doesn’t have a **basic conjunctive interpretation**. It is true in situations 1 and 4 in (12) and [inadequate] in situations 2, 3 and 5.
+The conjunctive expression in (11) doesn’t have a **basic conjunctive interpretation**. It is true in situations 1 and 4 in (12) and [inadequate](../wiki/Inadequate) in situations 2, 3 and 5.
 
 **(11)** Mary or John earned 1000 euros.  
 [*C* [*A* Mary ] or [*B* John ]] earned 1000 euros.
