@@ -1,4 +1,4 @@
-This wiki will be used to collaboratively work on entries for the new TerraLing/SSWL glossary.
+This wiki will be used to collaboratively work on entries for the new TerraLing/SSWL glossary which will then be added to the repository.
 
 ## General syntactic and semantic terminology
 
