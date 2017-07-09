@@ -91,7 +91,7 @@ Some potential coordinate structures give rise to the implication that a certain
 
 | (9) | German | | | | | | | | | 
 | - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 
-| a. | Die | Anna | und | die | Maria | haben | einen | Kaffee | getrunken. |
+| **a.** | Die | Anna | und | die | Maria | haben | einen | Kaffee | getrunken. |
 | | the | Anna | and | the | Maria | have.3PL | a | coffee | drink.PTCP |
 
 ‘Anna and Maria had a cup of coffee.’
@@ -102,15 +102,18 @@ There are some apparent counterexamples – however, all of them involve pronoun
 in (10-a) the pronoun *seine* can be bound by *jeder Typ* ‘every guy’, producing the interpretation that every guy kissed his own girlfriend. This reading is unavailable in (10-b), which can only mean that a certain unspecified person’s girlfriend kissed every guy. Similarly, the pronoun in (11-a) may be coreferent with the name *Peter* inside the first coordinate, but in (11-b) this reading is unavailable. These examples do **not** constitute evidence against classifying this construction as coordination.
 
 **(10)** German
-| a. ||||||||
+| **a.** ||||||||
 | - | - | - | - | - | - | - | - | 
 | Jeder | Typ | und | seine | Freundin | haben | sich | geküsst. |
 | every | guy | and | his | girlfriend | have.3PL | REFL | kiss.PTCP |
+
 ‘Each of the guys and his girlfriend kissed.’ (bound reading possible)
-| b. ||||||||
+
+| **b.** ||||||||
 | - | - | - | - | - | - | - | - | 
 | Seine | Freundin | und | jeder | Typ | haben | sich | geküsst. |
 | his | girlfriend | and | every | guy | have.3PL | REFL | kiss.PTCP |
+
 ‘His girlfriend and each of the guys kissed.’ (no bound reading)
 
 **(11)** German
