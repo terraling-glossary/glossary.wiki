@@ -87,12 +87,12 @@ In other words, if reversing the order of two expressions in a sentence changes 
 
 Some potential coordinate structures give rise to the implication that a certain asymmetric relation (e.g. a temporal or causal relation) must hold between the conjuncts. However, such implications do not always reflect asymmetric truth conditions. A good test to determine this is cancellation: If the additional meaning component is [cancellable], it is probably not truth-conditional.
 
-### Example
+### Examples
 
 **1.** English sentences with adjunct clauses introduced by *after* are not coordinate structures because (among other things) they violate semantic symmetry. (8-a) and (8-b) are not truth-conditionally equivalent because *after* specifies an asymmetric temporal relation between the two clauses and this meaning component is not cancellable.
 
-**(8)**
-**a.** Jane came after Mary came.
+**(8)**  
+**a.** Jane came after Mary came.  
 **b.** Mary came after Jane came.
 
 **2.** German *und*-conjunction satisfies our definition of semantic symmetry – for instance, (9-a) and (9-b) are equivalent.
