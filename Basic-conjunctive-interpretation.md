@@ -26,25 +26,25 @@ Consider Situation Set I:
 
 The conjunctive expression in (2) has a **basic conjunctive interpretation**: It is true in situations 1 and 2, where both A and B are true. It is inadequate in situation 3, where B is inadequate and also inadequate in situation 4, where both A and B are inadequate.
 
-**(2)** Mary bought a house and John bought a car.
+**(2)** Mary bought a house and John bought a car.  
 [*C* [*A* Mary bought a house] and [*B* John bought a car]].
 
 The conjunctive expression in (3) does not have a **basic conjunctive interpretation**: It is true not only in situations 1 and 2, but also in situation 3.
 
-**(3)** Mary bought a house or John bought a car. 
+**(3)** Mary bought a house or John bought a car.  
 [*C* [*A* Mary bought a house] or [*B* John bought a car]].
 
 The conjunctive expression in (4) does not have a basic conjunctive interpretation: It is true in situation 1, and inadequate not only in situations 3 and 4, but also in situation 2.
 
-**(4)** Mary bought a house before John bought a car.
+**(4)** Mary bought a house before John bought a car.  
 [*C* [*A* Mary bought a house] before [*B* John bought a car]].
 
 # 2 Predicates
 
 If the conjunctive expression (labelled ‘C’ in the examples) contains two predicates of individuals, A, B, which both take the same number of arguments, then this conjunctive expression has a **basic conjunctive interpretation** if and only if the following holds: 
 
-*If all argument slots of the conjunctive expression are filled by singular, non-collective proper names (e.g. Mary), the resulting expression is true in each
-situation where both combining A with all its arguments and combining B with all its arguments yields a true statement.* 
+*If all argument slots of the conjunctive expression are filled by singular, non-collective proper names (e.g. Mary), the resulting expression is true in each situation where both combining A with all its arguments and combining B with all its arguments yields a true statement.* 
+
 *If all argument slots of the conjunctive expression are filled by singular, non-collective proper names, the resulting expression is [inadequate] in each situation where combining one or both of A and B with all its arguments yields [inadequate] statements.*
 
 ## Examples
@@ -59,12 +59,12 @@ Consider Situation Set II:
 
 The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situation 1 and [inadequate] in situations 2 and 3.
 
-**(5)** John smoked and danced.
+**(5)** John smoked and danced.  
 John [*C* [*A* smoked] and [*B* danced] ].
 
 The conjunctive expression in (6) does not have a **basic conjunctive interpretation**: It is true not only in situation 1, but also true in situation 2.
 
-**(6)** John smoked or danced.
+**(6)** John smoked or danced.  
 John [*C* [*A* smoked] or [*B* danced] ].
 
 # 3 Individuals
@@ -91,12 +91,12 @@ Consider Situation Set III:
 
 The conjunctive expression in (7) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate] in situations 2 and 3.
 
-**(7)** Mary and John are blond.
+**(7)** Mary and John are blond.  
 [*C* [*A* Mary ] and [*B* John ]] are blond.
 
 The conjunctive expression in (8) does not have a basic conjunctive interpretation: It is true in situation 1, but also in situation 2.
 
-**(8)** Mary or John is blond.
+**(8)** Mary or John is blond.  
 [*C* [*A* Mary ] or [*B* John ]] is blond.
 
 Now consider Situation Set IV:
@@ -124,10 +124,10 @@ Now consider Situation Set V:
 
 The conjunctive expression in (10) has a **basic conjunctive interpretation**. It is true in situations 1, 2 and 3 in (11), and [inadequate] in situations 4 and 5.
 
-**(10)** Mary and John earned 1000 euros.
+**(10)** Mary and John earned 1000 euros.  
 [*C* [*A* Mary ] and [*B* John ]] earned 1000 euros.
 
 The conjunctive expression in (11) doesn’t have a **basic conjunctive interpretation**. It is true in situations 1 and 4 in (12) and [inadequate] in situations 2, 3 and 5.
 
-**(11)** Mary or John earned 1000 euros.
+**(11)** Mary or John earned 1000 euros.  
 [*C* [*A* Mary ] or [*B* John ]] earned 1000 euros.
