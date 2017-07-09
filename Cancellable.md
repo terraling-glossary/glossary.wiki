@@ -15,8 +15,8 @@ individual conjuncts. For instance, on hearing (1), speakers may infer (2).
 
 This implication is cancellable because the discourses in (3), in which it is explicitly denied, are not contradictory.
 
-**(3)**
-**a.** Sarah had breakfast and drove to the office, but not in that order.
+**(3)**  
+**a.** Sarah had breakfast and drove to the office, but not in that order.  
 **b.** Sarah had breakfast and drove to the office. Actually, she had breakfast after she arrived at the office.
 
 ### Example 2 
@@ -33,8 +33,8 @@ This implication is not cancellable since the discourse in (5) is perceived as c
 
 The sentences in (6) both imply (7).
 
-**(6)**
-**a.** John stopped smoking.
+**(6)**  
+**a.** John stopped smoking.  
 **b.** John never stopped smoking.
 
 **(7)** At some point in time, John smoked.
