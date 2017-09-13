@@ -6,13 +6,13 @@ To test whether a given coordinate structure in a given language has a non-distr
 * Sentences where the subject is a [definite plural DP](../wiki/Definite-plural-DP) or a [coordination](../wiki/Coordination) of singular proper names with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). Some examples from English, with the plural expression in italics, are given in (1).
 * Sentences where the subject is an [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP). Some examples from English, with the indefinite cardinal DP in italics, are given in (2).
 
-**(1)**
-**a.** *The detectives* [called Mary, met up with Sue, and wrote to Max]. 
-**b.** *The women* [smoked, drank and danced]. 
+**(1)**  
+**a.** *The detectives* [called Mary, met up with Sue, and wrote to Max].  
+**b.** *The women* [smoked, drank and danced].  
 **c.** *Mary, Ann and Laura* [smoked, drank and danced]. 
 
-**(2)** 
-**a.** *More than four of the women* [smoked, drank and danced]. 
+**(2)**   
+**a.** *More than four of the women* [smoked, drank and danced].   
 **b.** *Exactly two detectives* [called Mary, met up with Sue, and wrote to Max]. 
 
 Note that we use the notions [definite plural DP](../wiki/Definite-plural-DP) and [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness.
@@ -23,8 +23,8 @@ A sentence of the type described above allows for a non-distributive conjunctive
 
 The italicized sentences in (3) (= 1-b/c) allow for a non-distributive conjunctive interpretation of the VP conjunction because they can be judged true in scenario (4). (The additional context given in the *but* clauses in (3) is not strictly necessary, but this kind of contrast between the VP coordination and another predicate in the following sentence can help to make the non-distributive interpretation salient.)
 
-**(3)** 
-**a.** *The women [smoked, drank and danced]*, but the men just drank water and played board games.
+**(3)**   
+**a.** *The women [smoked, drank and danced]*, but the men just drank water and played board games.  
 **b.** *Mary, Ann and Laura [smoked, drank and danced]*, but they almost never talked to the men.
 
 **(4)** SCENARIO: Mary, Ann and Laura were the only women at yesterday's party. All three of them danced. Mary and Ann smoked (but Laura did not) and Ann and Laura drank (but Mary did not).
@@ -45,18 +45,18 @@ More generally: In sentences of the type (1), with a definite plural or a conjun
 
 (4) is a good scenario to test for a non-distributive conjunctive interpretation because all of the conditions in (5) are met:
 
-**(5)**
-**a.** Each of the three women satisfies one or more of the predicates *smoked*, *drank* and *danced*.
-**b.** Each of the predicates *smoked*, *drank* and *danced* is satisfied by one or more of the three women.
+**(5)**  
+**a.** Each of the three women satisfies one or more of the predicates *smoked*, *drank* and *danced*.  
+**b.** Each of the predicates *smoked*, *drank* and *danced* is satisfied by one or more of the three women.  
 **c.** It is not the case that all the women satisfy all three predicates (for instance, Mary did not drink).
 
 Since (3-a) and (3-b) are judged true in scenario (4), the VP conjunctions in these sentences have a non-distributive conjunctive interpretation. If (3-a) and (3-b) were judged false or [inadequate](../wiki/Inadequate) in scenario (4), the VP conjunction in these sentences would not have a non-distributive conjunctive interpretation.
 
 Sinilarly, in scenario (7), the three conditions in (8) are met: 
 
-**(8)**
-**a.** Each of the two detectives satisfies one or more of the predicates *called Mary*, *met up with Sue* and *wrote to Max*.
-**b.** Each of the predicates is satisfied by one of the detectives.
+**(8)**  
+**a.** Each of the two detectives satisfies one or more of the predicates *called Mary*, *met up with Sue* and *wrote to Max*.  
+**b.** Each of the predicates is satisfied by one of the detectives.  
 **c.** It is not the case that both of the detectives satisfy all three predicates (for instance, Peter did not meet up with Sue).
 
 Since (6) can be judged true in scenario (7), the VP conjunction in (6) has a non-distributive conjunctive interpretation.
@@ -92,8 +92,8 @@ In scenario (13), the number of women who individually satisfy *one or more* of 
 
 In order to give a more general description of the kind of scenario we are looking for, we need to make reference to the **NP predicate** that the numeral and/or determiner combines with to form the indefinite cardinal DP. Some examples are given below: 
 
-**(14)**
-**a.** *exactly two detectives*: the NP predicate is the property of being a detective.
+**(14)**  
+**a.** *exactly two detectives*: the NP predicate is the property of being a detective.  
 **b.** *more than four of the women**: the NP predicate is the property of being one of the women.
 
 The VP conjunction in a sentence of the type (2) has a **non-distributive conjunctive interpretation** if the sentence is judged true in a scenario where the following three conditions hold:
@@ -104,18 +104,18 @@ The VP conjunction in a sentence of the type (2) has a **non-distributive conjun
 
 So, (11) is a good test scenario for (10) because the following three conditions are met: 
 
-**(15)**
-**a.** Each of the predicates *called Mary*, *met up with Sue*, and *wrote to Max* is satisfied by at least one detective.
-**b.** There are exactly two detectives who individually satisfy *one or more* of these predicates.
+**(15)**  
+**a.** Each of the predicates *called Mary*, *met up with Sue*, and *wrote to Max* is satisfied by at least one detective.  
+**b.** There are exactly two detectives who individually satisfy *one or more* of these predicates.  
 **c.** It is not the case that there are exactly two detectives who individually satisfy *each* of these predicates (in fact, no detective does).
 
 Since (10) can be judged true in scenario (11), the VP coordination in (10) has a non-distributive conjunctive interpretation.
 
 Similarly, (13) is a good test scenario for (12) because the following three conditions are met:
 
-**(16)**
-**a.** Each of the predicates *smoked*, *drank* and *danced* is satisfied by at least one woman.
-**b.** There are more than four women who individually satisfy *one or more* of these predicates.
+**(16)**  
+**a.** Each of the predicates *smoked*, *drank* and *danced* is satisfied by at least one woman.  
+**b.** There are more than four women who individually satisfy *one or more* of these predicates.  
 **c.** It is not the case that there are more than four women who individually satisfy *each* of these predicates (in fact, no woman does).
 
 Since (12) can be judged true in scenario (13), the VP conjunction in (12) has a non-distributive conjunctive interpretation.
@@ -124,7 +124,7 @@ Since (12) can be judged true in scenario (13), the VP conjunction in (12) has a
 
 * It is important to use an indefinite cardinal DP that imposes a **lower bound**, such as *exactly two detectives* and *more than four of the women* in the examples above. Other examples of indefinite cardinal DPs with a lower bound in English are *at least five of the women*, *two or more detectives* and *some of the women*. If the DP does not impose a lower bound, it is impossible to construct a scenario of the required kind. For instance, given a sentence like (17), our test would require a scenario in which the group of people who satisfy at least one of the VP conjuncts includes less than five women. But then the group of people who satisfy *all* of them must also include less than five women. Therefore, examples like (17) cannot be used to show that the non-distributive conjunctive interpretation is present.
 
-**(17)** **not** a good test for distributivity
+**(17)** **not** a good test for distributivity  
 *Less than five of the women* [smoked, drank and danced].
 
 * For the question whether a given test sentence has a non-distributive conjunctive interpretation, it does not matter whether it is also true in other scenarios that do not satisfy the conditions described, or whether it is ambiguous.
