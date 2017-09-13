@@ -7,13 +7,13 @@ To test whether a given coordinate structure in a given language has a non-distr
 * Sentences where the subject is an [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP). Some examples from English, with the indefinite cardinal DP in italics, are given in (2).
 
 **(1)**
-**a.** *The detectives* [called Mary, met up with Sue, and wrote to Max].
-**b.** *The women* [smoked, drank and danced].
-**c.** *Mary, Ann and Laura* [smoked, drank and danced].
+**a.** *The detectives* [called Mary, met up with Sue, and wrote to Max]. 
+**b.** *The women* [smoked, drank and danced]. 
+**c.** *Mary, Ann and Laura* [smoked, drank and danced]. 
 
-**(2)**
-**a.** *More than four of the women* [smoked, drank and danced].
-**b.** *Exactly two detectives* [called Mary, met up with Sue, and wrote to Max].
+**(2)** 
+**a.** *More than four of the women* [smoked, drank and danced]. 
+**b.** *Exactly two detectives* [called Mary, met up with Sue, and wrote to Max]. 
 
 Note that we use the notions [definite plural DP](../wiki/Definite-plural-DP) and [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness.
 
