@@ -66,11 +66,11 @@ Since (6) can be judged true in scenario (7), the VP conjunction in (6) has a no
 * To test for a non-distributive conjunctive interpretation of VP conjunction in your language, you should use a scenario like (4) or (7) where **each** of the people that the subject refers to individually has *at least one* of the properties in the VP conjunction. For instance, scenario (9) is not a good way of testing for the non-distributive conjunctive interpretation because Peter does not individually have any of the properties in the VP conjunction. Given a scenario like (9), speakers may be unsure whether (6) is true or disagree on whether (6) is true, for reasons that are unrelated to the non-distributive interpretation. It is important to use scenarios where it is *obvious* that each of the individuals referred to by the subject satisfies at least one of the VP conjuncts.
 
 **(9)** **not** a good test for non-distributivity   
-SCENARIO: The two detectives Peter and Laura are working on a case together. On the first day of the investigation, Laura contacted all three of the suspects: She called Mary and met with Sue. The following day, Laura wrote to the third suspect, Max. She then discussed her findings with Peter.
+SCENARIO: The two detectives Peter and Laura are working on a case together. On the first day of the investigation, Laura contacted all three of the suspects: She called Mary and met with Sue. The following day, Laura wrote to the third suspect, Max. Then she discussed her findings with Peter.
 
 * More generally, it does not matter whether your test sentence is also true in other scenarios that are not of the kind described above, or whether it is ambiguous. All that matters is that it can be judged true in *some* scenarios of the kind described here.
 
-* The term "non-distributive conjunctive interpretation" is also used for a certain type of reading that definite plural DPs, or conjunctive coordinations of proper names, can have if they co-occur with a VP that is not coordinated. This is not the same thing as the kind of ``non-distributive conjunctive interpretation'' of VP coordination that we are interested in here.
+* The term "non-distributive conjunctive interpretation" is also used for a certain type of reading that definite plural DPs, or conjunctive coordinations of proper names, can have if they co-occur with a VP that is not coordinated. This is not the same thing as the kind of "non-distributive conjunctive interpretation" of *predicate coordination* that we are interested in here.
 
 # 2 Indefinite cardinal DP in subject position
 
