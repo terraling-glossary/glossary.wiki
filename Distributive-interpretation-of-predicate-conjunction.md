@@ -54,7 +54,7 @@ Again, this is a good test for distributivity because the people that the subjec
 
 * To test for a distributive conjunctive interpretation of VP conjunction in your language, you should use a scenario like (4) or (7) where **each** of the individuals that the subject refers to has **all** of the properties in the VP conjunction. For instance, (6) is also true in scenario (9), but this is not a good way of testing for the distributive conjunctive interpretation because Laura does not have all of the properties in the VP conjunction (because she did not write to Max). Note that given scenario (9), speakers may be unsure whether (8-a) is true or disagree on whether (8-a) is true. It is important to use scenarios where it is *obvious* that the group of individuals referred to by the subject satisfies all of the VP conjuncts.
 
-**(9)** **not** a good test for distributivity 
+**(9)** **not** a good test for distributivity  
 SCENARIO: The two detectives Peter and Laura are working on a case together. On the first day of the investigation, Laura met with one of the suspects, Sue, and sent an email to the second suspect, Max. On the second day, Peter discovered that there was a third suspect, Mary. Peter met with Sue and wrote to Max again, but he also called Mary.
 
 * More generally, it does not matter whether your test sentence is also true in other scenarios that are not of the kind described here, or whether it is ambiguous. All that matters is that it can be judged true in *some* scenarios of the kind described here.
