@@ -16,7 +16,7 @@ To test whether a given coordinate structure in a given language has a distribut
 
 Note that we use the notions [definite plural DP](../wiki/Definite-plural-DP) and [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness. 
 
-A sentence of the type described above allows for a distributive conjunctive interpretation of the predicate conjunction if it is true in a certain type of scenario. Below, we describe the relevant scenarios separately for definite plural DPs/conjunctive coordinations ([section 1]()) and for indefinite cardinal DPs ([section 2]()).
+A sentence of the type described above allows for a distributive conjunctive interpretation of the predicate conjunction if it is true in a certain type of scenario. Below, we describe the relevant scenarios separately for definite plural DPs/conjunctive coordinations ([section 1](../wiki/Distributive-interpretation-of-predicate-conjunction#1-definite-plural-or-conjunctive-coordination-in-subject-position)) and for indefinite cardinal DPs ([section 2]()).
 
 # 1 Definite plural or conjunctive coordination in subject position
 
