@@ -17,7 +17,7 @@ To test whether a given coordinate structure in a given language has a non-distr
 
 Note that we use the notions [definite plural DP](../wiki/Definite-plural-DP) and [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness.
 
-A sentence of the type described above allows for a non-distributive conjunctive interpretation of the predicate conjunction if it is true in a certain type of scenario. Below, we describe the relevant scenarios separately for definite plural DPs/conjunctive coordinations ([section 1](../wiki/Non-distributive-conjunctive-interpretation-of-predicate-conjunction#1-definite-plural-or-conjunctive-coordination-in-subject-position)) and for indefinite cardinal DPs ([section 2](../wiki/Non-distributive-conjunctive-interpretation-of-predicate-conjunction#2-indefinite-cardinal-dp-in-subject-position)).
+A sentence of the type described above allows for a non-distributive conjunctive interpretation of the predicate conjunction if it is true in a certain type of scenario. Below, we describe the relevant scenarios separately for definite plural DPs/conjunctive coordinations ([section 1](../wiki/Non-distributive-interpretation-of-predicate-conjunction#1-definite-plural-or-conjunctive-coordination-in-subject-position)) and for indefinite cardinal DPs ([section 2](../wiki/Non-distributive-interpretation-of-predicate-conjunction#2-indefinite-cardinal-dp-in-subject-position)).
 
 # 1 Definite plural or conjunctive coordination in subject position
 
