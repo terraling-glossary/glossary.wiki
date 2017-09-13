@@ -59,7 +59,7 @@ SCENARIO: The two detectives Peter and Laura are working on a case together. On 
 
 * More generally, it does not matter whether your test sentence is also true in other scenarios that are not of the kind described here, or whether it is ambiguous. All that matters is that it can be judged true in *some* scenarios of the kind described here.
 
-* The term ``distributive conjunctive interpretation'' is also used for a certain type of reading that definite plural DPs, or conjunctive coordinations of proper names, can have if they co-occur with a VP that is not coordinated. This is not the same thing as the kind of ``distributive conjunctive interpretation'' of VP coordination that we are interested in here.
+* The term "distributive conjunctive interpretation" is also used for a certain type of reading that definite plural DPs, or conjunctive coordinations of proper names, can have if they co-occur with a VP that is not coordinated. This is not the same thing as the kind of "distributive conjunctive interpretation" of VP coordination that we are interested in here.
 
 # 2 Indefinite cardinal DP in subject position
 
