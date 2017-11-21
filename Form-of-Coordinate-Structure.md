@@ -1,4 +1,4 @@
-`Form of Coordinate Structure' refers to the formal realization of a coordinate structure with [basic conjunctive interpretation](). When talking about a Form of Coordinate Structure only what is present inside of the syntactic constituent formed by the Coordinate Structure is relevant. For instance, the two English sentences in **(2)** exhibit the very same Form of Coordinate Structure which can be schematically represented as:
+`Form of Coordinate Structure' refers to the formal realization of a [coordinate structure](). When talking about a Form of Coordinate Structure only what is present inside of the syntactic constituent formed by the Coordinate Structure is relevant. For instance, the two English sentences in **(2)** exhibit the very same Form of Coordinate Structure which can be schematically represented as:
 
 **(1)** *X* ... **and** *Z*
 
