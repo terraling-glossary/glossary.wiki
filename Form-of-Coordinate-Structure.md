@@ -4,11 +4,11 @@
 
 **(2)**
 
-**(a)** \[<sub>A</sub> Mary, Lisa **and** John\] baked a cake \[<sub>B</sub> ∅].
+**(a)** \[<sub>A</sub> Mary, Lisa **and** John\] baked a cake.
 
-**(b)** \[<sub>A</sub> Mary, Lisa, Bill **and** John\] baked a cake \[<sub>B</sub> each\].
+**(b)** \[<sub>A</sub> Mary, Lisa, Bill **and** John\] baked a cake **each**.
 
-The fact that **(2a)** and **(2b)** differ from each other in the presence of an external marker (labelled as B) that affects the interpretation of the coordinate structure A is irrelevant as for the determination of the Form of Coordinate Structure. **(2a)** and **(2b)** have the same Form of Coordinate Structure because the constituents labelled as A are formally identical with respect to the distribution of the coordination markers (in this case, *and*).
+The fact that **(2a)** and **(2b)** differ from each other in the presence of an external marker **each** that affects the interpretation of the coordinate structure A is irrelevant as for the determination of the Form of Coordinate Structure. **(2a)** and **(2b)** have the same Form of Coordinate Structure because the constituents labelled as A are formally identical with respect to the distribution of the coordination markers (in this case, *and*).
 
 The following Hungarian sentences from Szabolcsi (2015: 180-181) present different Forms of Coordinate Structure (the bracketed portions correspond to the coordinate structures), as the distribution of the markers *és* and *is* is different in the two sentences:
 
