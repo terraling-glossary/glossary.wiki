@@ -24,7 +24,7 @@ The following Hungarian sentences from Szabolcsi (2015: 180-181) present differe
 | Kati | **is** | **és** | Mari | **is** | 100 | kilót | nyomott. |
 | Kati | too | and | Mari | too | 100 | kg | weighed |
 
-It is not necessary that the markers used are different in order for two Forms of Coordinate Structures to be distinguished. For instance, even if it is only the distribution of a marker that varies, a difference between two expressions qualifies as a difference in the Form of Coordinate Structure, as it is the case with the following Serbo-Croatian examples:
+It is not necessary that the markers used are different in order for two Forms of Coordinate Structures to be distinguished. For instance, even if it is only the distribution of a marker that varies, a difference between two expressions qualifies as a difference in the Form of Coordinate Structure, as it is the case with the following Serbo-Croatian examples, where the markers are morphologically the same:
 
 **(4)**
 
