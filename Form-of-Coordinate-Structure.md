@@ -21,7 +21,7 @@ The following Hungarian sentences from Szabolcsi (2015: 180-181) present differe
 
 |**(b)**| | | | | | | |
 | - | - | - | - | - | - | - | - |
-| Kati | **is** | (**és**) | Mari | **is** | 100 | kilót | nyomott. |
+| Kati | **is** | **és** | Mari | **is** | 100 | kilót | nyomott. |
 | Kati | too | and | Mari | too | 100 | kg | weighed |
 
 It is not necessary that the markers used are different in order for two Forms of Coordinate Structures to be distinguished. For instance, even if it is only the distribution of a marker that varies, a difference between two expressions qualifies as a difference in the Form of Coordinate Structure, as it is the case with the following Serbo-Croatian examples:
@@ -35,12 +35,11 @@ It is not necessary that the markers used are different in order for two Forms o
 
 ‘Jana, Ivan and Milan earned exactly 100 euros each.’  [Jovana Gajić on TerraLing](http://test.terraling.com/groups/8/examples/16182)
 
-|**(b)**| | | | | | | | | | 
-| - | - | - | - | - | - | - | - | - | - |
-| Jana | (i) | Ivan | i | Milan | su | zaradili | tačno | sto | evra. |
-| Jana.NOM | and | Ivan.NOM | and | Milan.NOM | AUX.3PL | earn.PART.PL.M | exactly | hundred | euros.GEN |
+|**(b)**| | | | | | | | | 
+| - | - | - | - | - | - | - | - | - |
+| Jana | Ivan | i | Milan | su | zaradili | tačno | sto | evra. |
+| Jana.NOM | Ivan.NOM | and | Milan.NOM | AUX.3PL | earn.PART.PL.M | exactly | hundred | euros.GEN |
 
 ‘Jana, Ivan and Milan earned exactly 100 euros.’   [Jovana Gajić on TerraLing](http://test.terraling.com/groups/8/examples/16177)
 
-
-**(4a)** and **(4b)** differ from each other in the Form of Coordinate Structure despite the fact that both coordinate structures contain the marker *i*: in fact, in **(4a)** the marker obligatorily precedes each conjunct, in **(4b)** it is obligatory only on the last conjunct. This is enough for distinguishing two distinct Forms of Coordinate Structure for Serbo-Croatian on the basis of the examples in **(4)**.
+**(4a)** and **(4b)** differ from each other in the Form of Coordinate Structure despite the fact that both coordinate structures contain the marker *i*: in fact, in **(4a)** the marker obligatorily precedes each conjunct, in **(4b)** it only occurs on the last conjunct. This is enough for distinguishing two distinct Forms of Coordinate Structure for Serbo-Croatian on the basis of the examples in **(4)**.
