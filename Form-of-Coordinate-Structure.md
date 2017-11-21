@@ -43,4 +43,4 @@ It is not necessary that the markers used are different in order for two Forms o
 ‘Jana, Ivan and Milan earned exactly 100 euros.’   [Jovana Gajić on TerraLing](http://test.terraling.com/groups/8/examples/16177)
 
 
-**(4a)** and **(4b)** differ from each other in the Form of Coordinate Structure despite the fact that both coordinate structures are build with the marker *i*: in fact, in **(4a)** the marker obligatorily precedes each conjunct, in **(4b)** it is obligatory only on the last conjunct. This is enough a fact for distinguishing two distinct Forms of Coordinate Structure for Serbo-Croatian on the basis of the examples in **(4)**.
+**(4a)** and **(4b)** differ from each other in the Form of Coordinate Structure despite the fact that both coordinate structures are built with the marker *i*: in fact, in **(4a)** the marker obligatorily precedes each conjunct, in **(4b)** it is obligatory only on the last conjunct. This is enough for distinguishing two distinct Forms of Coordinate Structure for Serbo-Croatian on the basis of the examples in **(4)**.
