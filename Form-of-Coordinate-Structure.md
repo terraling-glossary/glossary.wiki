@@ -24,7 +24,7 @@ The following Hungarian sentences from Szabolcsi (2015: 180-181) present differe
 | Kati | **is** | (**és**) | Mari | **is** | 100 | kilót | nyomott. |
 | Kati | too | and | Mari | too | 100 | kg | weighed |
 
-It is not necessary that the markers used are different in order for two Forms of Coordinate Structures to be distinguished. For instance, even if it is only the distribution of a marker that varies, a difference between two expressions qualify as a difference in the Form of Coordinate Structure, as it is the case with the following Serbo-Croation examples:
+It is not necessary that the markers used are different in order for two Forms of Coordinate Structures to be distinguished. For instance, even if it is only the distribution of a marker that varies, a difference between two expressions qualifies as a difference in the Form of Coordinate Structure, as it is the case with the following Serbo-Croatian examples:
 
 **(4)**
 
@@ -35,7 +35,7 @@ It is not necessary that the markers used are different in order for two Forms o
 
 ‘Jana, Ivan and Milan earned exactly 100 euros each.’  [Jovana Gajić on TerraLing](http://test.terraling.com/groups/8/examples/16182)
 
-|**(a)**| | | | | | | | | | 
+|**(b)**| | | | | | | | | | 
 | - | - | - | - | - | - | - | - | - | - |
 | Jana | (i) | Ivan | i | Milan | su | zaradili | tačno | sto | evra. |
 | Jana.NOM | and | Ivan.NOM | and | Milan.NOM | AUX.3PL | earn.PART.PL.M | exactly | hundred | euros.GEN |
