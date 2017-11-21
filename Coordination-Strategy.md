@@ -10,12 +10,12 @@
 
 These three sentences have the very same coordinate structure (A) in subject position: however, they exhibit different Coordination Strategies, which differ from each other in the marker outside of the coordinate structure *Mary, Lisa and John*. 
 
-Of course, if two expressions (like the following two fictional English examples) differ only because of a marker which appears *inside* of the coordinate structure, then this would also be a case of different Coordination Strategies:
+Of course, if two expressions differ only because of a marker which appears *inside* of the coordinate structure, then this would also be a case of different Coordination Strategies:
 
 **(2)**
 
 **(a)** \[<sub>A</sub> Mary, Lisa **and** John\] baked a cake.
 
-**(b)** \[<sub>A</sub> **m** Mary, **m** Lisa **and** **m** John\] baked a cake.
+**(b)** \[<sub>A</sub> Mary, **and both** Lisa **and** John\] baked a cake.
 
 How the markers contribute to the interpretation of the coordinate structure and whether they are optional or obligatory is irrelevant in order to qualify something as a strategy on its own, provided the marker does in fact contribute to it in some way.
