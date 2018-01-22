@@ -16,19 +16,23 @@ In (3-a), it is not immediately obvious whether *each* modifies the entire coord
 **(a)** The guests are each drinking, smoking and dancing.  
 **(b)** The guests have each been drinking, smoking and dancing.
 
-Another test involves ''syntactic displacement'' operations that displace the coordinate structure into a different position. If your language has a syntactic operation of this kind, and the additional marker can be left behind by displacement, this shows that it can appear outside the coordinate structure. For instance, 'alle' ('all') in the German example (4-a) does not count as a marker within the coordinate structure because it may be separated from the coordinate structure by topicalization (4-b).
+Another test involves **syntactic displacement** operations that displace the coordinate structure into a different position. If your language has a syntactic operation of this kind, and the additional marker can be left behind by displacement, this shows that it can appear outside the coordinate structure. For instance, *alle* ('all') in the German example (4-a) does not count as a marker within the coordinate structure because it may be separated from the coordinate structure by topicalization (4-b).
 
-''(5)'' German 
+**(5)** German 
 
-| ''(a)'' ||||||||
+| **(a)** ||||||||
 |-|-|-|-|-|-|-|-|
 | Die | Gäste | haben | alle | getrunken, | geraucht | und | getanzt. |
 | the | guests | have.PL | all | drunk | smoked | and | danced |
 
-`The guests all drank, smoked and danced.'
+'The guests all drank, smoked and danced.'
 
-(b) [Getrunken, geraucht und getanzt] haben die Gäste alle. \\
-drunk smoked and danced have.\textsc{pl} the guests all \\
-`The guests all drank, smoked and danced.'
+
+| **(b)** ||||||||
+|-|-|-|-|-|-|-|-|
+| [Getrunken, | geraucht | und | getanzt] | haben | die | Gäste | alle. |
+| drunk | smoked | and | danced | have.PL | the | guests | all |
+
+'The guests all drank, smoked and danced.'
 
 If a property definition requires you to decide whether some marker occurs within the coordinate structure, and the tests involving intervening syntactic elements or displacement cannot be applied or are uninformative in your language, please provide a short comment. In this case, for the purposes of the property value, you can assume that it does occur within the coordinate structure.
