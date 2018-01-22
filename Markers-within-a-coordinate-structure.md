@@ -12,7 +12,7 @@ One source of such evidence is the **position of the marker relative to other sy
 
 In (3-a), it is not immediately obvious whether *each* modifies the entire coordinate structure or just the first conjunct. But in (3-b), since *been* is outside the VP coordination, so is *each*. This suggests that the marker can appear outside the coordinate structure in examples like (3-a) as well.
  
-**(3)**
+**(3)**  
 **(a)** The guests are each drinking, smoking and dancing.  
 **(b)** The guests have each been drinking, smoking and dancing.
 
