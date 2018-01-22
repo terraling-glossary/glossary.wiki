@@ -1,10 +1,10 @@
 It is not always clear whether an additional marker that occurs at the beginning or at the end of a [coordination](../wiki/Coordination) is structurally "within" the coordination. For instance, let's consider a fictional dialect of English that has some marker 'bla' that affects the meaning of a VP coordination. While 'bla' is clearly within the VP coordination in (1), the structure of a string like (2) might be (2-a) or (2-b). So how can we tell whether the marker 'bla' is in fact part of the coordinate structure or not?
 
-''(1)'' The guests smoked, drank and bla danced.
+**(1)** The guests smoked, drank and bla danced.
 
-''(2)'' The guests bla smoked, drank and danced.  
-''(a)'' The guests [bla [smoked, drank and danced]]
-''(b)'' The guests [[bla smoked], drank and danced]
+**(2)** The guests bla smoked, drank and danced.  
+**(a)** The guests [bla [smoked, drank and danced]]
+**(b)** The guests [[bla smoked], drank and danced]
 
 For the purposes of our Terraling project, a marker counts as ''within a coordinate structure'' if some constituency tests that are independent of coordination can be applied, but such tests yield 'no clear evidence' that the marker 'can have a position outside' the coordinate structure. 
 
