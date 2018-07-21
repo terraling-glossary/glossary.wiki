@@ -1,7 +1,7 @@
 
 We are interested in sentences that contain a [coordination](../wiki/Coordination) of two or more one-place predicates with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). A **non-distributive conjunctive interpretation** is one of the possible readings of such coordinate structures. 
 
-To test whether a given coordinate structure in a given language has a non-distributive conjunctive interpretation, we have to use sentences with a **semantically plural expression** in subject position. Here, we describe how to test for a non-distributive conjunctive interpretation for two types of semantically plural expressions:
+To test whether a given coordinate structure in a given language has a non-distributive conjunctive interpretation, we have to use sentences with a **semantically plural expression** in subject position. Here, we describe how to test this interpretation for two types of semantically plural expressions:
 
 * Sentences where the subject is a [definite plural DP](../wiki/Definite-plural-DP) or a [coordination](../wiki/Coordination) of singular proper names with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). Some examples from English, with the plural expression in italics, are given in (1).
 * Sentences where the subject is an [indefinite cardinal DP](../wiki/Indefinite-cardinal-DP). Some examples from English, with the indefinite cardinal DP in italics, are given in (2).
