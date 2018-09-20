@@ -33,18 +33,18 @@ If it occurs under a verb like *say*, nothing changes if we are talking about th
 
 **(5)** Sue says: *Mary said that I should go to jail.*
 
-**a.** can mean that Mary said: ``Sue should go to jail.''
+**a.** can mean that Mary said: “Sue should go to jail.“
 
-**b.** cannot mean that Mary said: ``I [= Mary] should go to jail.''
+**b.** cannot mean that Mary said: “I [= Mary] should go to jail.“
 
 Now consider the ambiguous case without a complementizer as in (6). (6) has two meanings. On the one hand, it has the reading (6-a). In this case, it is identical in meaning to (5) and we are dealing with a structure where we are talking about the **content** of what Mary said. However, as opposed to (5), (6) can also express that Mary said that she herself should go to jail (6-b). In this case, we would be dealing with a **quotation**.
 
 **(6)** Sue says: *Mary said I should go to jail.*
 
-**a.** can mean that Mary said: ``Sue should go to jail.''
+**a.** can mean that Mary said: “Sue should go to jail.“
 
-**b.** can mean that Mary said: ``I [= Mary] should go to jail.''
+**b.** can mean that Mary said: “I [= Mary] should go to jail.“
 
 Accordingly, you can test for quotations by checking the behavior of indexicals in the embedded clause. If they behave just as in non-embedded contexts (e.g. *I* still refers to the speaker), you are not dealing with a quotation. If they don't behave as in the non-embedded context (e.g. *I* refers to the subject of *say*), you have reason to believe that we are dealing with a quotation.
 
-There are a number of other indexicals you could use. In English, for instance, you could use *you, today, tomorrow, here …. However, we suggest using the first person pronoun as it might be easiest.
+There are a number of other indexicals you could use. In English, for instance, you could use *you, today, tomorrow, here* …. However, we suggest using the first person pronoun as it might be easiest.
