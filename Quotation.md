@@ -32,14 +32,18 @@ In particular, we can consider the behavior of **indexical** expressions, like t
 If it occurs under a verb like *say*, nothing changes if we are talking about the content of what is said. To see the point, let us consider the configuration that includes a complementizer, as in {1}. In such configurations, we can only talk about the content of what was said. What we observe is that in such configurations, *I* must still refer to the speaker. For instance, Sue's utterance in (5) can mean (5-a), but not (5-b). 
 
 **(5)** Sue says: *Mary said that I should go to jail.*
-**(a.)** can mean that Mary said: ``Sue should go to jail.''
-**(b.)** cannot mean that Mary said: ``I [= Mary] should go to jail.''
+
+**a.** can mean that Mary said: ``Sue should go to jail.''
+
+**b.** cannot mean that Mary said: ``I [= Mary] should go to jail.''
 
 Now consider the ambiguous case without a complementizer as in (6). (6) has two meanings. On the one hand, it has the reading (6-a). In this case, it is identical in meaning to (5) and we are dealing with a structure where we are talking about the **content** of what Mary said. However, as opposed to (5), (6) can also express that Mary said that she herself should go to jail (6-b). In this case, we would be dealing with a **quotation**.
 
 **(6)** Sue says: *Mary said I should go to jail.*
-**(a.)** can mean that Mary said: ``Sue should go to jail.''
-**(b.)** can mean that Mary said: ``I [= Mary] should go to jail.''
+
+**a.** can mean that Mary said: ``Sue should go to jail.''
+
+**b.** can mean that Mary said: ``I [= Mary] should go to jail.''
 
 Accordingly, you can test for quotations by checking the behavior of indexicals in the embedded clause. If they behave just as in non-embedded contexts (e.g. *I* still refers to the speaker), you are not dealing with a quotation. If they don't behave as in the non-embedded context (e.g. *I* refers to the subject of *say*), you have reason to believe that we are dealing with a quotation.
 
