@@ -29,7 +29,7 @@ In particular, we can consider the behavior of **indexical** expressions, like t
 
 **(4)** *I should go to jail.*
 
-If it occurs under a verb like *say*, nothing changes if we are talking about the content of what is said. To see the point, let us consider the configuration that includes a complementizer, as in {1}. In such configurations, we can only talk about the content of what was said. What we observe is that in such configurations, *I* must still refer to the speaker. For instance, Sue's utterance in (5) can mean (5-a), but not (5-b). 
+If it occurs under a verb like *say*, nothing changes if we are talking about the content of what is said. To see the point, let us consider the configuration that includes a complementizer, as in (1). In such configurations, we can only talk about the content of what was said. What we observe is that in such configurations, *I* must still refer to the speaker. For instance, Sue's utterance in (5) can mean (5-a), but not (5-b). 
 
 **(5)** Sue says: *Mary said that I should go to jail.*
 
