@@ -1,4 +1,4 @@
-# Definition
+## Definition
 
 **Quotation** is the phenomenon that we can report the *form* of a linguistic expression. We will sometimes be interested in whether a complement clause of a predicate like *say* is a quotation or not; the following should help you to identify such quotations.
 
@@ -18,7 +18,7 @@ However, we can also use the verb *say* to convey the **form** of what someone s
 
 There are a number of predicates in English that behave analogously: Predicates that directly relate to speech acts like *tell, answer, shout, sigh, swear*, but also predicates relating to explicit reflection like *think, observe, conclude* etc.
 
-# A test for quotation: Indexicals
+## A test for quotation: Indexicals
 
 So how do we find out whether a given clause is a quotation or not when it is embedded by such a predicate? While English has a way to indicate that we are talking about **content** - namely complementizers like *that* in (1) - it does not have an analogous way to indicate quotation: We just saw that the sentence in (3), which doesn't contain a complementizer, is ambiguous. However, there are other tests that will tell us whether we are dealing with a quotation. 
 
