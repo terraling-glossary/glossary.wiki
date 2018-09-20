@@ -7,6 +7,7 @@ With a verb like English *say*, we can convey the **content** of what someone sa
 **(1)**	 *Mary said that the pope lives in Rome.*
 
 **(2)** 	
+
 **a.** SCENARIO A: Mary said: “The pope lives in Rome”.
 
 **b.** SCENARIO B: Mary said: “The pope lives in the capital of Italy”.
