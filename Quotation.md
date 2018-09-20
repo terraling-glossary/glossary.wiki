@@ -7,9 +7,9 @@ With a verb like English *say*, we can convey the **content** of what someone sa
 **(1)**	 *Mary said that the pope lives in Rome.*
 
 **(2)** 	
-**a.** SCENARIO A: Mary said: “The pope lives in Rome”.
-**b.** SCENARIO B: Mary said: “The pope lives in the capital of Italy”.
-**c.** SCENARIO C: Mary said: “Franciscus lives in Rome”.
+* (a) SCENARIO A: Mary said: “The pope lives in Rome”.
+* (b) SCENARIO B: Mary said: “The pope lives in the capital of Italy”.
+* (c) SCENARIO C: Mary said: “Franciscus lives in Rome”.
 	
 However, we can also use the verb *say* to convey the **form** of what someone said. More precisely, if you hear the sentence in (3), it could convey one of two things: On the one hand, it could be like (1) and tell us something about the **content** of what Mary said. In this case, it would be true in all the scenarios in (2). However, it could also relate to the **form** of what Mary said, i.e. report the exact words she used. In this case, it would only be true in the scenario in (2-a), but not in the scenarios in (2-b) or (2-c). This latter case would be an instance of **quotation** - also called `reported direct speech'. (In writing, we usually distinguish indicate quotation by special symbols, i.e. we would write *Mary said “The pope lives in Rome”.*
 
