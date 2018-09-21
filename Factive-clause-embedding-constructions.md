@@ -3,6 +3,7 @@
 Being **factive** or **non-factive** is a property of constructions in which a predicate combines with an embedded clause. The predicate can be a verb, as in (1-a), but may also belong to another category, for instance adjectives as in (1-b).
 
 **(1)**
+
 **a.** John **knows** that Mary is asleep.
 
 **b.** John is **aware** that Mary is asleep.
@@ -20,6 +21,7 @@ What we mean by "simple sentences" is described below in the section "How to tes
 Applied to the English verb *know*, (I) says that speakers will conclude (2-b) from (2-a).
 
 **(2)**
+
 **a.** John **knows** that Mary is asleep. 
 
 **b.** Mary is asleep.
@@ -27,11 +29,13 @@ Applied to the English verb *know*, (I) says that speakers will conclude (2-b) f
 To test condition (II), we first look at *negation*. Negation blocks many logical inferences: While one can infer (3-b) from (3-a), one cannot infer (4-b) from (4-a).
 
 **(3)**
+
 **a.** John ate a large sandwich. 
 
 **b.** John ate a sandwich.
 
 **(4)**
+
 **a.** John didn't eat a large sandwich.
 
 **b.** John didn't eat a sandwich.
@@ -39,6 +43,7 @@ To test condition (II), we first look at *negation*. Negation blocks many logica
 But importantly, the inference associated with *know*, however, is still present under negation: Speakers still infer (5-b) from (5-a).
 
 **(5)**
+
 **a.** John doesn't **know** that Mary is asleep.
 
 **b.** Mary is asleep.
@@ -56,6 +61,7 @@ If possible, use examples where the verb in the embedded clause combines with si
 For instance, the sentences in (6) are good test sentences for the clause-embedding predicate *think*:
 
 **(6)**
+
 **a.** John thinks that it is raining.
 
 **b.** Mary thinks that Ann is sleeping.
@@ -73,6 +79,7 @@ Here, we illustrate the test criteria with the English predicates *think* and *k
 First, we construct simple test sentences, like (7) below.
 
 **(7)**
+
 **a.** John thinks that it is raining.
 
 **b.** John knows that it is raining.
@@ -80,6 +87,7 @@ First, we construct simple test sentences, like (7) below.
 Next, you have to conjoin this sentence with the negation of the embedded clause (*it isn't raining* for (7)). 
 
 **(8)**
+
 **a.** John thinks that it is raining, but it isn't raining.
 
 **b.** #John knows that it is raining, but it isn't raining.
@@ -97,6 +105,7 @@ For instance, (8-a) is judged to be an acceptable, non-contradictory sentence, s
 The easiest way to test this condition is to use the negation of the sentence you used for condition (I), if this sentence can be negated. For instance, you could use the sentences in (9), corresponding to (7). The negation should be in the main clause, not in the embedded clause.
 
 **(9)**
+
 **a.** John doesn't think that it is raining.
 
 **b.** John doesn't know that it is raining.
@@ -104,6 +113,7 @@ The easiest way to test this condition is to use the negation of the sentence yo
 Now you have to combine this sentence in a discourse with the negation of the embedded clause. A good context to use is the following:
 
 **(10)**
+
 **a.** John doesn't think that it is raining. He is right: It really isn't raining.
 
 **b.** #John doesn't know that it is raining. He is right: It really isn't raining.
@@ -117,6 +127,7 @@ If the negation test cannot be applied -- for instance because it is ungrammatic
 **Questions**: Try to form a polar question out of the sentence you used to test condition (I). If the predicate is factive, a discourse like (11), where this question is combined with the negation of the embedded clause, should be incoherent:
 
 **(11)**
+
 **a.** It isn't raining. Does John think it is raining?
 
 **b.** #It isn't raining. Does John know it is raining?
@@ -126,6 +137,7 @@ Since (11-a) is coherent, *think* is not factive. (11-b) is judged to be incoher
 **Conditionals**: Try to embed your test sentence from condition (I) in a conditional clause (a construction similar in meaning to *if ... then*; there does not have to be any word or morpheme that means *if*). Combine this with the negation of the embedded clause, in a context similar to (12): 
 
 **(12)**
+
 **a.** If John thinks it is raining, he should take a look outside. It isn't raining at all.
 
 **b.** #If John knows it is raining, he should take a look outside. It isn't raining at all.
@@ -139,6 +151,7 @@ If the predicate is factive, this discourse should be incoherent. So this test t
 Since (13-a) is acceptable, the verb *hisbir* 'explained' is not factive by itself. The unacceptability of (13-b) shows that, when *ze* is added, the resulting construction satisfies condition (I) for factivity. To show that the construction is factive under our definition, condition (II) must be tested as well.
 
 **(13)** Hebrew (Kastner 2015: 160)
+
 **a.** hu hisbir [Å¡e-ha-binyan karas] aval hu lo be'emet karas
 
 he explained COMP-the-building collapsed but he NEG really collapsed
@@ -170,5 +183,7 @@ Kibo-TOP Dana-NOM this book-ACC read-PST-DEC-ADN kes-ACC believe-PST-DEC but fac
 ## References
 
 Kastner, Itamar (2015): Factivity mirrors interpretation: The selectional requirements of presuppositional verbs. *Lingua* 164: 156-188.
+
 Moulton, Keir and Bogal-Allbritten, Elizabeth (to appear): Nominalized clauses and reference to propositional content. To appear in *Proceedings of Sinn und Bedeutung 21*.
+
 Shim, Ji Young and Ihsane, Tabea (2015): Facts: The interplay between the matrix predicate and its clausal complement. *Newcastle and Northumbria Working Papers in Linguistics* 21(1), 130-144
