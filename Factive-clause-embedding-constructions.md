@@ -122,7 +122,7 @@ The discourse in (10-a) is judged to be acceptable and non-contradictory. This s
 
 #### Additional contexts in case you are unsure
 
-If the negation test cannot be applied -- for instance because it is ungrammatical to combine the clause-embedding predicate with negation, or because you or your consultants don't have a clear judgment on the counterpart of (10) -- try to use the following additional contexts: 
+If the negation test cannot be applied - for instance because it is ungrammatical to combine the clause-embedding predicate with negation, or because you or your consultants don't have a clear judgment on the counterpart of (10) - try to use the following additional contexts: 
 
 **Questions**: Try to form a polar question out of the sentence you used to test condition (I). If the predicate is factive, a discourse like (11), where this question is combined with the negation of the embedded clause, should be incoherent:
 
