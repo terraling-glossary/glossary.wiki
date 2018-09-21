@@ -98,7 +98,7 @@ If speakers judge this discourse to be contradictory or [inadequate]() in some o
 
 For instance, (8-a) is judged to be an acceptable, non-contradictory sentence, so *think* is not factive. On the other hand, speakers find (8-b) odd, so *know* might be factive.
 
-### Testing condition (II)
+## Testing condition (II)
 
 #### The negation test
 
