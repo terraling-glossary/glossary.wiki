@@ -28,13 +28,9 @@ The element that selects for the embedded clause may basically have any syntacti
 In some languages, complement clauses exhibit nominal features such as nominalization markers, case markers and/or determiners, as in the example (5) from Sakha (Yakut). It has been observed that in Sakha, the verb of a complement clause, which occurs in participle form and shows agreement with the subject, may show some features of nominalization, like e.g. case marking (cf. Baker, 2011).
 
 | (5) Sakha | (Baker, 2011:2) | | | |
-
 | - | â€“ | - | - | - |
-
 | Min | ehigi | bÃ¼gÃ¼n | kyaj-byk-kyt-yn | ihit-ti-m. |
-
 | I | you | today | win-PTPL-2pP-ACC | hear-PAST-1sS |
-
 `I heard that you won today.'
 
 For our purpose, this still counts as complement clause as long as the nominalized construction is similar in meaning to structures with a complement clause.
