@@ -35,6 +35,7 @@ Here are some notes on what we mean by `predicates selecting complement clauses'
 **(5)**
 
 a. SITUATION 1: Mary says: *John likes Peter.*
+
 b. SITUATION 2: Mary says: *My brother likes Peter.*
 
 If we talk about the form of the utterance of Mary, i.e. if the complement clause is a quotation, (4) can only describe situation 1, but not situation 2. If the content of the complement clause is relevant, but not the form, (4) can describe both situation 1 and situation 2. It is the latter type of complement clauses that matters here. For a detailed description of what counts as a quotation, see the glossary entry on [quotation]().
