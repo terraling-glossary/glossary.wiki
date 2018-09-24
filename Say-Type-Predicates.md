@@ -10,17 +10,17 @@ b. Mary says **John likes Peter.**
 
 Here are some notes on what we mean by `predicates selecting complement clauses', and how to test this for a given predicate:
 
-â€¢ It does not matter whether the complement clause includes a complementizer, like *that* in (1a) or not, as in (1b). 
+- It does not matter whether the complement clause includes a complementizer, like *that* in (1a) or not, as in (1b). 
 
-â€¢ It also does not matter whether the verb in the complement clause is finite, as long as all of the verb's arguments also occur in the complement clause. 
+- It also does not matter whether the verb in the complement clause is finite, as long as all of the verb's arguments also occur in the complement clause. 
 
-â€¢ It also does not matter if the complement clause is nominalized: I.e. if your language nominalizes complement clauses in such contexts, this does not mean that your language does not have a *say*-type predicate. 
+- It also does not matter if the complement clause is nominalized: I.e. if your language nominalizes complement clauses in such contexts, this does not mean that your language does not have a *say*-type predicate. 
 
-â€¢ It might be the case that the predicate also selects for other complements (see e.g. (2)). However, this is not relevant here.
+- It might be the case that the predicate also selects for other complements (see e.g. (2)). However, this is not relevant here.
 
 **(2)** Mary said two words.
 
-â€¢ To test whether a predicate selects complement clauses, you should pick examples in which none of the arguments in the complement clause refers to the subject of the matrix clause, i.e. to the individual that says something. For instance, (3) is not a good test case since *she* can be interpreted as referring to Mary.
+- To test whether a predicate selects complement clauses, you should pick examples in which none of the arguments in the complement clause refers to the subject of the matrix clause, i.e. to the individual that says something. For instance, (3) is not a good test case since *she* can be interpreted as referring to Mary.
 
 **(3)** Mary says that she smokes.
 
@@ -44,4 +44,4 @@ If we talk about the form of the utterance of Mary, i.e. if the complement claus
 
 This suggests that *say* is not a factive predicate. For a detailed discussion of how to test whether a given predicate is factive, see the glossary entry on [factive predicates](). In general, a predicate does **not** count as a *say*-type predicate if it is factive. 
 
-Note that the syntactic category of the predicate does not matter for our purposes. It does not have to be a verb like English *say*. This means that if you find a predicate in your language that has all of the properties in (i)--(iii), your language will have a ***say*-type predicate**, even if that predicate is a noun or an adjective.
+Note that the syntactic category of the predicate does not matter for our purposes. It does not have to be a verb like English *say*. This means that if you find a predicate in your language that has all of the properties in (i)-(iii), your language will have a ***say*-type predicate**, even if that predicate is a noun or an adjective.
