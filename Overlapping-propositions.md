@@ -1,4 +1,4 @@
-Two clauses express **overlapping propositions** if they can both be true at the same time, and neither of them strongly suggests that the other is false. Sometimes you might need two sentences (or embedded clauses) that express overlapping propositions -- or non-overlapping propositions -- in order to test some semantic property in your language. Here, we describe how to find good pairs of test sentences for this purpose.
+Two clauses express **overlapping propositions** if they can both be true at the same time, and neither of them strongly suggests that the other is false. Sometimes you might need two sentences (or embedded clauses) that express overlapping propositions - or non-overlapping propositions - in order to test some semantic property in your language. Here, we describe how to find good pairs of test sentences for this purpose.
 
 ### Clear cases of non-overlapping propositions
 
