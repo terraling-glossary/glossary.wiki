@@ -94,7 +94,7 @@ Next, we conjoin this sentence with the negation of the embedded clause (*it isn
 
 If your language doesn't have a counterpart of *but*, use a counterpart of *and* or just a sequence of two sentences without a [coordinator](https://github.com/terraling-glossary/glossary/wiki/Coordinator).
 
-If speakers judge this discourse to be contradictory or [inadequate]() in some other way, the construction might be factive. In this case, continue to the tests for condition (II). On the other hand, if speakers accept this discourse and do not find it contradictory, the construction is probably not factive.
+If speakers judge this discourse to be contradictory or [inadequate](https://github.com/terraling-glossary/glossary/wiki/Inadequate) in some other way, the construction might be factive. In this case, continue to the tests for condition (II). On the other hand, if speakers accept this discourse and do not find it contradictory, the construction is probably not factive.
 
 For instance, (8-a) is judged to be an acceptable, non-contradictory sentence, so *think* is not factive. On the other hand, speakers find (8-b) odd, so *know* might be factive.
 
