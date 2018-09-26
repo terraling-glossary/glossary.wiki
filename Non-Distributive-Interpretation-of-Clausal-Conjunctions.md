@@ -16,7 +16,7 @@ A sentence of the type described above allows for a non-distributive conjunctive
 
 # 1 Test scenarios
 
-Sentences like (2) and (4) (= 1-a/c) allow for a non-distributive conjunctive interpretation of the clausal conjunction (at least for some speakers) because they can be judged true in scenarios (3) and (5), respectively. (The additional context given in the *but* clauses in (2) and (4) is not necessary, but this kind of contrast between the coordination and another sentence can help to make the non-distributive interpretation salient.)
+Sentences like (2) and (4) (= 1-a/c) allow for a non-distributive conjunctive interpretation of the clausal conjunction (at least for some speakers) because they can be judged true in scenarios (3) and (5), respectively. (The *but* clauses in (2) and (4) are not necessary, but this kind of contrast between the coordination and another sentence might make it easier for speakers to get this interpretation.)
 
 **(2)** ***The detectives** know that [Mary lives in Vienna and Ann lives in Berlin]* (but they still have no idea how to track them down).  
 
