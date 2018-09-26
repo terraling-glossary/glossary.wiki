@@ -170,9 +170,10 @@ B) In **Korean**, embedded clauses with the nominalizer *kes* usually satisfy at
 
 **(14)** Korean (Moulton & Bogal-Allbritten to appear)
 
-**a.** *#Kibo-nun [Dana-ka i chayk-ul ilk-ess-nun kes-ul] mit-ess-ta, kulente sasil-un Dana-nun i chayk-ul ilk-ci anh-ass-ta.*
-
-Kibo-TOP Dana-NOM this book-ACC read-PST-ADN kes-ACC believe-PST-DEC but fact-TOP Dana-TOP this book-ACC read-NEG-PST-DEC
+| **a.** | | | | | | | | | | | | | | 
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| *#Kibo-nun* | *[Dana-ka* | *i* | *chayk-ul* | *ilk-ess-nun* | *kes-ul]* | *mit-ess-ta,* | *kulente* | *sasil-un* | *Dana-nun* | *i* | *chayk-ul* | *ilk-ci* | *anh-ass-ta.* |
+| Kibo-TOP | Dana-NOM | this | book-ACC | read-PST-ADN | kes-ACC | believe-PST-DEC | but | fact-TOP | Dana-TOP | this | book-ACC | read-NEG-PST-DEC |
 
 'Kibo believed (the fact) that Dana read this book, but Dana didn't read it.'
 
