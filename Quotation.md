@@ -14,10 +14,11 @@ With a verb like English *say*, we can convey the **content** of what someone sa
 
 **c.** SCENARIO C: Mary said: “Franciscus lives in Rome”.
 	
-However, we can also use the verb *say* to convey the **form** of what someone said. More precisely, if you hear the sentence in (3), it could convey one of two things: On the one hand, it could be like (1) and tell us something about the **content** of what Mary said. In this case, it would be true in all the scenarios in (2). However, it could also relate to the **form** of what Mary said, i.e. report the exact words she used. In this case, it would only be true in the scenario in (2-a), but not in the scenarios in (2-b) or (2-c). This latter case would be an instance of **quotation** - also called `reported direct speech'. (In writing, we usually distinguish indicate quotation by special symbols, i.e. we would write *Mary said “The pope lives in Rome”.*
-
+However, we can also use the verb *say* to convey the **form** of what someone said. More precisely, if you hear the sentence in (3), it could convey one of two things: On the one hand, it could be like (1) and tell us something about the **content** of what Mary said. In this case, it would be true in all the scenarios in (2). However, it could also relate to the **form** of what Mary said, i.e. report the exact words she used. In this case, it would only be true in the scenario in (2-a), but not in the scenarios in (2-b) or (2-c). This latter case would be an instance of **quotation** -- also called `reported direct speech'.
 
 **(3)** *Mary said the pope lives in Rome.*
+
+In writing, we usually distinguish indicate quotation by special symbols, i.e. we would write *Mary said “The pope lives in Rome”.*
 
 There are a number of predicates in English that behave analogously: Predicates that directly relate to speech acts like *tell, answer, shout, sigh, swear*, but also predicates relating to explicit reflection like *think, observe, conclude* etc.
 
