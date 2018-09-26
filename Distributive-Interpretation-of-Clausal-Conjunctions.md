@@ -42,7 +42,7 @@ For instance, sentence (2) (repeated below) is a good test sentence because the 
 
 **(2)** *The detectives know that [Mary lives in Vienna and Ann lives in Berlin].*
 
-(6) is not a good test sentence because, given general world knowledge (the fact that France is in Europe) the first conjunct follows from the second. Such examples often seem unacceptable for reasons that have nothing to do with the interpretation of conjunction.
+(6) is not a good test sentence because, given general world knowledge (the fact that France is in Europe) the first conjunct follows from the second. Such examples often seem odd for reasons that have nothing to do with distributivity.
 
 **(6)** ?*The detectives know that Mary lives in Europe and she lives in France.*
 
