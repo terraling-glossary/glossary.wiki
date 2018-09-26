@@ -36,7 +36,7 @@ Again, the following conditions hold in scenario (5):
 - each proposition is believed by one of them
 - but neither Mary nor Ann believes that both propositions are true.
 
-More generally: In sentences of the type (1), with a definite plural or a conjunctive coordination in subject position, the predicate conjunction has a **non-distributive conjunctive interpretation** if the sentence can be true in a scenario where all of the following conditions hold:
+More generally: The clausal conjunction in sentences of the type (1) has a **non-distributive conjunctive interpretation** if the sentence can be true in a scenario with all of the following properties:
 
 - Each individual in the group that the subject refers to stands in the relation required by the verb (believing, knowing, saying ...) to **one or more** of the clausal conjuncts
 - and each clausal conjunct stands in the required relation to **one or more** individuals in that group
