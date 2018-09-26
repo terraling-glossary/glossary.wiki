@@ -68,7 +68,7 @@ For instance, sentence (2) (repeated below) is a good test sentence because the 
 
 ## Covering all parts of the subject
 
-You should use a scenario like (3) or (5) where it is obvious that **each** of the people referred to by the subject stands in the relevant relation to at least one of the embedded clauses. For instance, (9) is not a good test scenario for example (2) because Bert does not know any of the embedded clauses. Given a scenario like (6), speakers may judge (2) as false or disagree on whether (2) is true, for reasons that are unrelated to the non-distributive interpretation.
+You should use a scenario like (3) or (5) where it is obvious that **each** of the people referred to by the subject stands in the relevant relation to at least one of the embedded clauses. For instance, (9) is not a good test scenario for example (2) because Bert does not know any of the embedded clauses. Given a scenario like (9), speakers may judge (2) as false or disagree on whether (2) is true, for reasons that are unrelated to the non-distributive interpretation.
 
 **(9)** **not** a good test for non-distributivity   
 SCENARIO:  Two detectives, Abe and Bert, are working on the same case independently of each other. By now, both Abe and Bert have found out that there are two main suspects, Mary and Ann. Abe has already found out that Mary lives in Vienna and that Ann lives in Berlin. Since he did not tell Bert about this information, Bert still has no idea where the suspects live. 
