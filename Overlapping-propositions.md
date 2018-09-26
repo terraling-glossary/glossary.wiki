@@ -41,46 +41,40 @@ c. *Mary is not married. Mary's current husband is a nice guy.*
 
 Two clauses A and B express overlapping propositions if all of the following conditions are met: 
 
-- the conjunction of A and B -- or a sequence in which B follows A -- is not judged to be contradictory;
+- a sequence in which B follows A is not judged to be contradictory;
 - if A is uttered out of the blue, speakers would not conclude that B is not true;
 - and if B is uttered out of the blue, speakers would not conclude that A is not true. 
 
 Again, if you are testing embedded clauses, use the corresponding main clauses when you test whether the propositions overlap. For instance, let's say we want to test whether the embedded clauses in (6) express overlapping propositions.
 
-**(6)** People think [A that John is hungry] and [B that John is thirsty].
+**(6)** *People think [A that John is hungry] and [B that John is thirsty].*
 
-The first condition is met since (7-a) and (7-b) are not contradictory.
+The first condition is met since (7) is not contradictory.
 
-**(7)**
-
-a. John is hungry and John is thirsty.
-
-b. John is hungry. John is thirsty.
-
+**(7)** *John is hungry. John is thirsty.*
 
 Further, when you hear (8-a) uttered out of the blue, you wouldn't conclude that John is not thirsty, and when you hear (8-b) uttered out of the blue, you wouldn't conclude that John is not hungry.
 
 **(8)**
 
-a. John is hungry.
+a. *John is hungry.*
 
-b. John is thirsty.
+b. *John is thirsty.*
 
 
 Therefore, A and B in (6) express overlapping propositions. Here are some more examples of overlapping propositions:
 
 **(9)** 
 
-a. John was awake yesterday morning. John was asleep yesterday afternoon.
+a. *John was awake yesterday morning. John was asleep yesterday afternoon.*
 
-b. Mary's father is very tall. Mary's father is very old.
+b. *Mary's father is very tall. Mary's father is very old.*
 
-c. Mary is not married. Mary's current boyfriend is a nice guy.
-
+c. *Mary is not married. Mary's current boyfriend is a nice guy.*
 
 ### Unclear cases
 
-Sometimes, the conjunction of two sentences A and B has a non-contradictory interpretation, but speakers still conclude from A that B is not true. In such cases, the inference that B is not true is [cancellable](https://github.com/terraling-glossary/glossary/wiki/Cancellable). 
+Sometimes, a sequence of two sentences A and B has a non-contradictory interpretation, but speakers still conclude from A that B is not true. In such cases, the inference that B is not true is [cancellable](https://github.com/terraling-glossary/glossary/wiki/Cancellable). 
 
 In such cases, it depends on your semantic/pragmatic theory whether the propositions overlap. So if you need overlapping (or non-overlapping) propositions for some test, do not use such examples.
 
@@ -88,13 +82,13 @@ Some examples are given in (10) and (11). The sequence of (10-a) and (10-b) has 
 
 **(10)** 
 
-a. John didn't stop smoking. 
+a. *John didn't stop smoking.*
 
-b. (In fact) John never smoked.
+b. *(In fact) John never smoked.*
 
 
 **(11)**
 
-a. John smoked some of the cigarettes.
+a. *John smoked some of the cigarettes.*
 
-b. (In fact) John smoked all of the cigarettes.
+b. *(In fact) John smoked all of the cigarettes.*
