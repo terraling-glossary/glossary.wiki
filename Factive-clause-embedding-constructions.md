@@ -151,6 +151,7 @@ A) In **Hebrew**, some verbs are not factive by themselves, but if the embedded 
 Since (13-a) is acceptable, the verb *hisbir* 'explained' is not factive by itself. The unacceptability of (13-b) shows that, when *ze* is added, the resulting construction satisfies condition (I) for factivity. To show that the construction is factive under our definition, condition (II) must be tested as well.
 
 **(13)** Hebrew (Kastner 2015: 160)
+
 | **a.** | | | | | | | | | 
 | - | - | - | - | - | - | - | - | - |
 | hu | hisbir | [še-ha-binyan | karas] | aval | hu | lo | be'emet | karas |
