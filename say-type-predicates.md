@@ -16,7 +16,7 @@ Here are some notes on what we mean by `predicates selecting [complement clauses
 
 - It also does not matter whether the verb in the complement clause is finite, as long as all of the verb's arguments also occur in the complement clause. 
 
-- It also does not matter if the complement clause is nominalized: I.e. if your language nominalizes complement clauses in such contexts, this does not mean that your language does not have a *say*-type predicate. 
+- It also does not matter if the complement clause is nominalized: If your language nominalizes complement clauses in such contexts, this does not mean that your language does not have a *say*-type predicate. 
 
 - It might be the case that the predicate also selects for other complements (see e.g. (2)). However, this is not relevant here.
 
