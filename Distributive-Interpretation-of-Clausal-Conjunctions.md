@@ -30,7 +30,7 @@ Sentences like (2) and (4) (= 1-a/c) allow for a distributive conjunctive interp
 
 Again, (5) is a good test scenario because Mary and Ann each believe *both* of the propositions expressed by the embedded clauses ((1) that all politicians belong to a secret conspiracy, and (2) that aliens are living among us).
 
-More generally: In sentences of the type (1), with a definite plural or a conjunctive coordination in subject position, the predicate conjunction has a **distributive conjunctive interpretation** if the sentence can be true in a scenario where the following condition holds: Each individual in the group that the subject refers to stands in the relation required by the verb (believing, knowing, saying ...) to **each** of the clausal conjuncts.
+More generally: In sentences of the type (1), the predicate conjunction has a **distributive conjunctive interpretation** if the sentence can be true in a scenario where the following condition holds: Each individual in the group that the subject refers to stands in the relation required by the verb (believing, knowing, saying ...) to **each** of the clausal conjuncts.
 
 Since (2) and (4) are judged true in the scenarios given above, the clausal conjunctions in these sentences have a distributive conjunctive interpretation. If an analogous example is judged false or [inadequate](../wiki/Inadequate) in such scenarios, the clausal conjunction does not have a distributive conjunctive interpretation.
 
