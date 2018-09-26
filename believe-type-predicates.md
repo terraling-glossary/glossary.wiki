@@ -40,6 +40,6 @@ A crucial property of *believe*-type predicates is that it does not matter for t
 
 **(5)**	 *Mary believes that John likes Peter, but John absolutely hates Peter!*
 
-This shows that *believe* is not a factive predicate. In general, a predicate does **not** count as a *believe*-type predicate if it is factive. For a detailed discussion of how to test whether a given predicate is factive, see the glossary entry on **factive predicates**. 
+This shows that *believe* is not a [factive](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions) predicate. In general, a predicate does **not** count as a *believe*-type predicate if it is factive. For a detailed discussion of how to test whether a given predicate is factive, see the glossary entry on [factive clause-embedding constructions](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions). 
 
 Note that the syntactic category of the predicate does not matter for our purposes. It does not have to be a verb like English *believe*. This means that if you find a predicate in your language that has both of the properties in (i)-(ii), your language will have a ***believe*-type predicate**, even if that predicate is a noun or an adjective.
