@@ -40,7 +40,7 @@ To test condition (II), we first look at *negation*. Negation blocks many logica
 
 **b.** *John didn't eat a sandwich.*
 
-However, importantly, the inference associated with *know*, is still present under negation: (5-b) still follows from (5-a).
+However, importantly, the inference associated with *know* is still present under negation: (5-b) still follows from (5-a).
 
 **(5)**
 
