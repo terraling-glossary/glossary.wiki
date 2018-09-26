@@ -30,7 +30,7 @@ To test condition (II), we first look at *negation*. Negation blocks many logica
 
 **(3)**
 
-**a.** *John ate a large sandwich. *
+**a.** *John ate a large sandwich.*
 
 **b.** *John ate a sandwich.*
 
