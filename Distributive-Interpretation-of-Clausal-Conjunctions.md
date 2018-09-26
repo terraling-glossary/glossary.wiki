@@ -1,15 +1,14 @@
 We are interested in sentences that contain a [coordination](../wiki/Coordination) of two or more [complement clauses](https://github.com/terraling-glossary/glossary/wiki/Complement-Clause) with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). A **distributive conjunctive interpretation** is one of the possible readings of such coordinate structures. 
 
-To test whether a coordinate structure in a given language has a distributive conjunctive interpretation, we have to construct sentences with a **semantically plural expression** in subject position. Here, we describe how to test this interpretation for sentences where the subject is a [definite plural DP](http://test.terraling.com/groups/8/properties/624) or a [coordination](../wiki/Coordination) of singular proper names. Some examples from English, with the plural expression in italics, are given in (1).
+To test whether a coordinate structure in a given language has a distributive conjunctive interpretation, we have to construct sentences with a **semantically plural expression** in subject position. Here, we describe how to test this interpretation for sentences where the subject is a [definite plural DP](http://test.terraling.com/groups/8/properties/624) or a [coordination](../wiki/Coordination) of singular proper names. Some examples from English, with the plural expression in boldface, are given in (1).
 
 **(1)**  
 
-a. *The detectives* know that [Mary lives in Vienna and Ann lives in Berlin].  
+**a.** **The detectives* know that [Mary lives in Vienna and Ann lives in Berlin]*.  
 
-b. *The women* said that [John was still at the party and Mary had already left].  
+**b.** **The women* said that [John was still at the party and Mary had already left]*.  
 
-c. *Mary and Ann* believe that [a secret conspiracy rules the world and aliens are living among us].
-
+**c.** **Mary and Ann* believe that [a secret conspiracy rules the world and aliens are living among us]*.
 
 Note that we use the notion [definite plural DP](../wiki/Definite-plural-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness. If a coordinate structure is used as the subject, that coordinate structure should also have a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation).
 
