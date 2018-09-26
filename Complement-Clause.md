@@ -22,7 +22,7 @@ In some languages, complementizers, like e.g. *that* in English, may be required
 
 The element that selects for the embedded clause may basically have any syntactic category and does not always have to be a verb, as in the sentences in (1). Consider for instance the example in (4), which illustrates a complement clause that is embedded under the noun *belief*.
 
-**(4)** Joanne had the belief [that Sue was studying].
+**(4)** *Joanne had the belief [that Sue was studying]*.
 
 In some languages, complement clauses exhibit nominal features such as nominalization markers, case markers and/or determiners, as in the example (5) from Sakha (Yakut). It has been observed that in Sakha, the verb of a complement clause, which occurs in participle form and shows agreement with the subject, may show some features of nominalization, like e.g. case marking (cf. Baker, 2011).
 
