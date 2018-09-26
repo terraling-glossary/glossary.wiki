@@ -1,4 +1,4 @@
-We are interested in sentences that contain a [coordination](../wiki/Coordination) of two or more embedded clauses with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). A **distributive conjunctive interpretation** is one of the possible readings of such coordinate structures. 
+We are interested in sentences that contain a [coordination](../wiki/Coordination) of two or more [complement clauses](...) with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). A **distributive conjunctive interpretation** is one of the possible readings of such coordinate structures. 
 
 To test whether a coordinate structure in a given language has a distributive conjunctive interpretation, we have to construct sentences with a **semantically plural expression** in subject position. Here, we describe how to test this interpretation for sentences where the subject is a [definite plural DP](../wiki/Definite-plural-DP) or a [coordination](../wiki/Coordination) of singular proper names. Some examples from English, with the plural expression in italics, are given in (1).
 
