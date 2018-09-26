@@ -118,7 +118,7 @@ Now you have to combine this sentence in a discourse with the negation of the em
 
 **b.** *#John doesn't know that it is raining. He is right: It really isn't raining.*
 
-The discourse in (10-a) is judged to be acceptable and non-contradictory. This shows that *think* is not factive. On the other hand, a speaker who utters (10-b) is judged to contradict herself. This shows that *know* is factive.
+The discourse in (10-a) is judged to be acceptable and non-contradictory. This shows that *think* is not factive. On the other hand, (10-b) is [inadequate](https://github.com/terraling-glossary/glossary/wiki/Inadequate): a speaker who utters (10-b) is judged to contradict herself. This shows that *know* is factive.
 
 #### Additional contexts in case you are unsure
 
