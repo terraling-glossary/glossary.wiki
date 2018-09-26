@@ -156,11 +156,13 @@ Since (13-a) is acceptable, the verb *hisbir* 'explained' is not factive by itse
 | - | - | - | - | - | - | - | - | - |
 | hu | hisbir | [še-ha-binyan | karas] | aval | hu | lo | be'emet | karas |
 | he | explained | COMP-the-building | collapsed | but | he | NEG | really | collapsed |
+
 'He explained that the building collapsed, but it didn't.'
 
-**b.** *#hu hisbir et ze še-ha-binyan karas aval hu lo be'emet karas*
-
-he explained ACC this COMP-the-building collapsed but he NEG really collapsed
+| **b.** | | | | | | | | | | 
+| - | - | - | - | - | - | - | - | - | - |
+| *#hu | hisbir | et | ze | še-ha-binyan | karas | aval | hu | lo | be'emet | karas* |
+| he | explained | ACC | this | COMP-the-building | collapsed | but | he | NEG | really | collapsed |
 
 'He explained the fact that the building collapsed, but it didn't.'
 
