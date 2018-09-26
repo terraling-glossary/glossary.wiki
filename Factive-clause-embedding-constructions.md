@@ -134,7 +134,7 @@ If the negation test cannot be applied -- for instance because it is generally o
 
 Since (11-a) is coherent, *think* is not factive. (11-b) is judged to be incoherent, which suggests that *know* is factive. 
 
-**Conditionals**: Try to embed your test sentence from condition (I) in a conditional clause (a construction similar in meaning to *if ... then*; there does not have to be any word or morpheme that means *if*). Combine this with the negation of the embedded clause, in a context similar to (12): 
+**Conditionals**: Try to embed your test sentence from condition (I) in a conditional clause (a construction similar in meaning to *if ... then*; there does not have to be any specific word or morpheme that means *if* or *then*). Combine this with the negation of the embedded clause, in a context similar to (12): 
 
 **(12)**
 
