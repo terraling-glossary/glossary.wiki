@@ -92,7 +92,7 @@ Next, we conjoin this sentence with the negation of the embedded clause (*it isn
 
 **b.** *#John knows that it is raining, but it isn't raining.*
 
-If your language doesn't have a counterpart of *but*, use a counterpart of *and* or just a sequence of two sentences without a [coordinator]().
+If your language doesn't have a counterpart of *but*, use a counterpart of *and* or just a sequence of two sentences without a [coordinator](https://github.com/terraling-glossary/glossary/wiki/Coordinator).
 
 If speakers judge this discourse to be contradictory or [inadequate]() in some other way, the construction might be factive. In this case, continue to the tests for condition (II). On the other hand, if speakers accept this discourse and do not find it contradictory, the construction is probably not factive.
 
