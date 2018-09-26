@@ -36,7 +36,7 @@ Here are some notes on what we mean by 'predicates selecting complement clauses'
 
 **(ii)** It has the same meaning as English *know*. Broadly speaking, if a subject knows the content of an embedded clause, this means that the subject thinks that the embedded clause is true, the subject is justified in thinking so, and the embedded clause is *actually* true. For instance, (1-a) means that Mary thinks that it is the case that John likes Peter, and it also tells us that John really likes Peter.
 
-More precisely, the predicate in question must be a **factive predicate** like English *know*: The entire sentence in (4) can only be true if it is the case that John likes Peter; and this inference still goes through when the main clause is embedded in contexts like negation, questions or conditionals. We can show this e.g. by considering discourses like (5) and (6): (5) is contradictory, which shows that English {\it know} requires the complement clause to be true. Also, (6-b) follows from (6-a), so negation does not block the inference to the truth of the embedded clause. For more tests and a more detailed description of the ones used here, see our glossary entry on [Factive clause embedding constructions](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions). 
+More precisely, the predicate in question must be a **factive predicate** like English *know*: The entire sentence in (4) can only be true if it is the case that John likes Peter; and this inference still goes through when the main clause is embedded in contexts like negation, questions or conditionals. We can show this e.g. by considering discourses like (5) and (6): (5) is contradictory, which shows that English *know* requires the complement clause to be true. Also, (6-b) follows from (6-a), so negation does not block the inference to the truth of the embedded clause. For more tests and a more detailed description of the ones used here, see our glossary entry on [Factive clause embedding constructions](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions). 
 
 **(4)**	*Mary knows **that John likes Peter**.*
 
@@ -46,8 +46,7 @@ More precisely, the predicate in question must be a **factive predicate** like E
 
 **a.**  *Mary doesn't know **that John likes Peter**.*
 
-**b.**  John likes Peter.
-
+**b.** *John likes Peter.*
 
 These tests together show that *know* is a [factive predicate](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions). In general, a predicate does **not** count as a *know*-type predicate if it is not factive. 
 
