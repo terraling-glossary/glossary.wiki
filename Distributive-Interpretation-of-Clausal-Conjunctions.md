@@ -16,7 +16,7 @@ A sentence of the type described above allows for a distributive conjunctive int
 
 # 1 Test scenarios
 
-Sentences like (2) and (4) (= 1-a/c) allow for a distributive conjunctive interpretation of the clausal conjunction because they can be judged true in scenarios (3) and (5), respectively. (The additional context given in the *but* clauses in (2) and (4) is not necessary, but this kind of contrast between the plural subject and another person might help to make the interpretation salient.)
+Sentences like (2) and (4) (= 1-a/c) allow for a distributive conjunctive interpretation of the clausal conjunction because they can be judged true in scenarios (3) and (5), respectively. (The *but* clauses in (2) and (4) are not necessary, but this kind of contrast between the plural subject and another person might make it easier for speakers to get this interpretation.)
 
 **(2)** ***The detectives** know that [Mary lives in Vienna and Ann lives in Berlin]* (but their bosses at the police department haven't found out about it yet).  
 
