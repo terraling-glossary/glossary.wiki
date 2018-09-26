@@ -2,7 +2,7 @@ Two clauses express **overlapping propositions** if they can both be true at the
 
 ### Clear cases of non-overlapping propositions
 
-Two clauses A and B express non-overlapping propositions if the conjunction of A and B - or a sequence in which B follows A - is judged to be contradictory. If you are testing embedded clauses, use the conjunction, or a sequence, of the corresponding main clauses.
+Two clauses A and B express non-overlapping propositions if a sequence in which B follows A is judged to be contradictory. If you are testing embedded clauses, use the conjunction, or a sequence, of the corresponding main clauses.
 
 For instance, let's say we want to know whether the two *that*-clauses A and B in (1) express non-overlapping propositions. 
 
