@@ -2,11 +2,11 @@ The term **complement clause** refers to a phrase that contains a verb and all o
 
 **(1)**
 
-a. *George knows [that Tim is a famous football player]*.
+**a.** *George knows [that Tim is a famous football player]*.
 
-b. *The neighbors said [that Mary was in prison]*.
+**b.** *The neighbors said [that Mary was in prison]*.
 
-c. *Joanne believed [that Sue was studying]*.
+**c.** *Joanne believed [that Sue was studying]*.
 
 In (1a), a complement clause is embedded under the verb *know*. In (1b), the embedded clause *that Mary was in prison* is the argument of the verb *say*. The verb *believe* embeds the complement clause *that Sue was studying* in (1c).
 
