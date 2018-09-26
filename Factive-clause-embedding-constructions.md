@@ -84,7 +84,7 @@ First, we construct simple test sentences, like (7) below.
 
 **b.** *John knows that it is raining.*
 
-Next, you have to conjoin this sentence with the negation of the embedded clause (*it isn't raining* for (7)). 
+Next, we conjoin this sentence with the negation of the embedded clause (*it isn't raining* for (7)). 
 
 **(8)**
 
