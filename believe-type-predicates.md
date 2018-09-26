@@ -34,7 +34,7 @@ Here are some notes on what we mean by 'predicates selecting complement clauses'
 
 **(ii)** It has the same meaning as English *believe*. Broadly speaking, if a subject believes the content of an embedded clause, this means that the subject thinks that the embedded clause is true. 
 
-A crucial property of *believe*-type predicates is that it does not matter for the meaning of the main clause whether the embedded clause is true, as long as the subject is certain that it is. For instance, (1-a) does not tell us anything about whether John really likes Peter, just about Mary's opinion about it. Therefore, the entire sentence in (4) can be true, even if it is not the case that John likes Peter. (I.e. Mary is misinformed.) We can show this by considering discourses like (5): (5) is not contradictory, which shows that English *believe* doesn't require the complement clause to be true. 
+A crucial property of *believe*-type predicates is that it does not matter for the meaning of the main clause whether the embedded clause is true, as long as the subject is certain that it is. For instance, (4) does not tell us anything about whether John really likes Peter, just about Mary's opinion about it. Therefore, the entire sentence in (4) can be true even if Mary is misinformed and it is not the case that John likes Peter. We can show this by considering discourses like (5): (5) is not contradictory, which shows that English *believe* doesn't require the complement clause to be true. 
 
 **(4)**	 *Mary believes **that John likes Peter**.*
 
