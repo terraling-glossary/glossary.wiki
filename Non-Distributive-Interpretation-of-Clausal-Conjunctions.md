@@ -8,7 +8,7 @@ a. ***The detectives** know that [Mary lives in Vienna and Ann lives in Berlin].
 
 b. ***The women** said that [John was still at the party and Mary had already left].* 
 
-c. ***Mary and Ann** believe that [a secret conspiracy rules the world and aliens are living among us]*.
+c. ***Mary and Ann** believe that [all politicians belong to a secret conspiracy and aliens are living among us]*.
 
 Note that we use the notion [definite plural DP](http://test.terraling.com/groups/8/properties/624) in the semantic sense. So the relevant examples also exist in languages that do not mark plural number or definiteness. If a coordinate structure is used as the subject, that coordinate structure should also have a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation).
 
