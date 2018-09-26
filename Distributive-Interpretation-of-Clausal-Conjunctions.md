@@ -4,11 +4,11 @@ To test whether a coordinate structure in a given language has a distributive co
 
 **(1)**  
 
-**a.** * *The detectives* know that [Mary lives in Vienna and Ann lives in Berlin]*.  
+**a.** ***The detectives** know that [Mary lives in Vienna and Ann lives in Berlin]*.  
 
-**b.** * *The women* said that [John was still at the party and Mary had already left]*.  
+**b.** ***The women** said that [John was still at the party and Mary had already left]*.  
 
-**c.** * *Mary and Ann* believe that [a secret conspiracy rules the world and aliens are living among us]*.
+**c.** ***Mary and Ann** believe that [a secret conspiracy rules the world and aliens are living among us]*.
 
 Note that we use the notion [definite plural DP](../wiki/Definite-plural-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness. If a coordinate structure is used as the subject, that coordinate structure should also have a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation).
 
