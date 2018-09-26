@@ -36,6 +36,8 @@ Since (2) and (4) are judged true in the scenarios given above, the clausal conj
 
 # 2 Methodological notes
 
+## Relation between the two complement clauses
+
 The clausal conjuncts should be chosen in such a way that neither of them follows from the other in the given context. By this, we mean that neither of the two clauses, when uttered by itself as a matrix sentence, would lead a hearer to conclude that the other is true, given your scenario and general world knowledge.
 
 For instance, sentence (2) (repeated below) is a good test sentence because the information that Mary lives in Vienna is not enough for a hearer to conclude that Ann lives in Berlin, unless the hearer has a lot of additional information about Mary and Ann.
