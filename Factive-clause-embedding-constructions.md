@@ -169,13 +169,21 @@ Since (13-a) is acceptable, the verb *hisbir* 'explained' is not factive by itse
 B) In **Korean**, embedded clauses with the nominalizer *kes* usually satisfy at least condition I for factivity. This is shown by the unacceptability of (14-a) (but additional tests are needed to show that this construction also satisfies condition (II) of our definition). But when the "declarative marker" *ta* is added in the embedded clause, the resulting construction is no longer factive: (14-b) is acceptable (Shim & Ihsane 2015; Moulton & Bogal-Allbritten to appear):
 
 **(14)** Korean (Moulton & Bogal-Allbritten to appear)
+
 **a.** 
+
 *#Kibo-nun* *[Dana-ka* *i* *chayk-ul* *ilk-ess-nun* *kes-ul]* *mit-ess-ta,* *kulente* *sasil-un* *Dana-nun* *i* *chayk-ul* *ilk-ci* *anh-ass-ta.*
+
 Kibo-TOP Dana-NOM this book-ACC read-PST-ADN kes-ACC believe-PST-DEC but fact-TOP Dana-TOP this book-ACC read-NEG-PST-DEC
+
 'Kibo believed (the fact) that Dana read this book, but Dana didn't read it.'
 
-**b.** *Kibo-nun [Dana-ka i chayk-ul ilk-ess-ta-nun kes-ul] mit-ess-ta, kulente sasil-un Dana-nun i chayk-ul ilk-ci anh-ass-ta.*
+**b.** 
+
+*Kibo-nun [Dana-ka i chayk-ul ilk-ess-ta-nun kes-ul] mit-ess-ta, kulente sasil-un Dana-nun i chayk-ul ilk-ci anh-ass-ta.*
+
 Kibo-TOP Dana-NOM this book-ACC read-PST-DEC-ADN kes-ACC believe-PST-DEC but fact-TOP Dana-TOP this book-ACC read-NEG-PST-DEC
+
 'Kibo believed (the claim) that Dana read this book, but Dana didn't read it.'
 
 ## References
