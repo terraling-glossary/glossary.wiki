@@ -13,16 +13,13 @@ More precisely, a ***know*-type predicate** is a predicate that has both of the 
 
 **b.** *Mary knows **John likes Peter**.*
 	
-	
-	
 Here are some notes on what we mean by 'predicates selecting complement clauses', and how to test this for a given predicate:
-
 
 - It does not matter whether the complement clause includes a complementizer, like *that* in (1-a) or not, as in (1-b). 
 
 - It also does not matter whether the verb in the complement clause is finite, as long as all of the verb's arguments also occur in the complement clause. 
 
-- It also does not matter if the complement clause is nominalized: I.e. if your language nominalizes complement clauses in such contexts, this does not mean that your language does not have a *know*-type predicate. 
+- It also does not matter if the complement clause is nominalized: If your language nominalizes complement clauses in such contexts, this does not mean that your language does not have a *know*-type predicate. 
 
 - Finally, it does not matter whether the predicate also selects for other complements. For instance, English *know* also selects for DPs, as shown in (2-a), and for prepositional phrases, as shown in (2-b). This is irrelevant for our purposes.
 
