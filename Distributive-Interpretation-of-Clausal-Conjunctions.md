@@ -50,7 +50,7 @@ For instance, sentence (2) (repeated below) is a good test sentence because the 
 
 **(7)** *The detectives know that Mary used to smoke and she stopped smoking last week.*
 
-(8) is not a good test sentence either: From the statement that some of the suspects are smokers, hearers are likely to conclude that not all of them are smokers. While this inference is [cancellable](...) and therefore probably not a logical entailment, it is still better to use examples that do not give rise to such inferences at all.
+(8) is not a good test sentence either: From the statement that some of the suspects are smokers, hearers are likely to conclude that not all of them are smokers. While this inference is [cancellable](https://github.com/terraling-glossary/glossary/wiki/Cancellable) and therefore probably not a logical entailment, it is still better to use examples that do not give rise to such inferences at all.
 
 **(8)** *The detectives know that some of the suspects are smokers and not all of them are smokers.*
 
