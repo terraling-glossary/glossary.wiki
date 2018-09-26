@@ -45,6 +45,6 @@ If we talk about the form of the utterance of Mary, i.e. if the complement claus
 
 **(7)** *Mary says that John likes Peter, but John absolutely hates Peter!*
 
-This suggests that *say* is not a [factive predicate](). For a detailed discussion of how to test whether a given predicate is factive, see the glossary entry on [factive clause-embedding constructions](). In general, a predicate does **not** count as a *say*-type predicate if it is factive. 
+This suggests that *say* is not a [factive predicate](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions). For a detailed discussion of how to test whether a given predicate is factive, see the glossary entry on [factive clause-embedding constructions](https://github.com/terraling-glossary/glossary/wiki/Factive-clause-embedding-constructions). In general, a predicate does **not** count as a *say*-type predicate if it is factive. 
 
 Note that the syntactic category of the predicate does not matter for our purposes. It does not have to be a verb like English *say*. This means that if you find a predicate in your language that has all of the properties in (i)-(iii), your language will have a ***say*-type predicate**, even if that predicate is a noun or an adjective.
