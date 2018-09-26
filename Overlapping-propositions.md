@@ -2,29 +2,21 @@ Two clauses express **overlapping propositions** if they can both be true at the
 
 ### Clear cases of non-overlapping propositions
 
-Two clauses A and B express non-overlapping propositions if a sequence in which B follows A is judged to be contradictory. If you are testing embedded clauses, use the conjunction, or a sequence, of the corresponding main clauses.
+Two clauses A and B express non-overlapping propositions if a sequence in which B follows A is judged to be contradictory. If you are testing embedded clauses, use a sequence of the corresponding main clauses.
 
 For instance, let's say we want to know whether the two *that*-clauses A and B in (1) express non-overlapping propositions. 
 
 **(1)** *People think [A that John is in London] and [B that he is in Paris].*
 
-We have to consider the main-clause conjunction in (2-a), or the sequence of two main clauses in (2-b). The relevant question is whether a speaker who utters (2-a) or (2-b) contradicts herself. If one interprets the two clauses in (2) as making statements about the speech time, (2-a) and (2-b) are judged to be contradictory. So A and B in (1) express non-overlapping propositions.
+We have to consider the discourse in (2). The relevant question is whether a speaker who utters (2) contradicts herself. If one interprets the two clauses in (2) as making statements about the speech time, (2) is judged to be contradictory. So A and B in (1) express non-overlapping propositions.
 
-**(2)**
+**(2)** ?*John is in London. He is in Paris.*
 
-a. ?*John is in London and he is in Paris.*
-
-b. ?*John is in London. He is in Paris.*
-
-However, the examples in (2) might have other readings that are not contradictory. If you need an unambiguous example of non-overlapping propositions, it often helps to add a phrase referring to a specific point in time, such as "right now" or "yesterday at 8 pm". In (3), A and B clearly express non-overlapping propositions because the discourses in (4) are contradictory.
+However, (2) might have other readings that are not contradictory. If you need an unambiguous example of non-overlapping propositions, it often helps to add a phrase referring to a specific point in time, such as *right now* or *yesterday at 8 pm*. In (3), A and B clearly express non-overlapping propositions because the discourse in (4) is contradictory.
 
 **(3)** *People think [A that John is in London right now] and [B that he is in Paris right now].*
 
-**(4)**
-
-a. #*John is in London right now and he is in Paris right now.*
-
-b. #*John is in London right now. He is in Paris right now.*
+**(4)** #*John is in London right now. He is in Paris right now.*
 
 
 Here are some more examples of non-overlapping propositions:
