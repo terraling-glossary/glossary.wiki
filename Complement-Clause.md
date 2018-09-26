@@ -12,11 +12,11 @@ In (1a), a complement clause is embedded under the verb *know*. In (1b), the emb
 
 This term excludes embedded clauses which are not selected by an element in the main clause. For instance, the English sentence in (2) does **not** contain a complement clause -- the phrase in brackets is an adverbial clause, i.e. it is **not** selected by the verb *leave* in the main clause. 
 
-**(2)** John left [before Mary sang].
+**(2)** *John left [before Mary sang]*.
 
 Subject clauses are also excluded. The sentence below does therefore **not** contain a complement clause as the clause *that Mary was in prison* functions as the subject of the verb *amuse* in the main clause.
 
-**(3)** [That Mary was in prison] amused the neighbors.
+**(3)** *[That Mary was in prison] amused the neighbors*.
 
 In some languages, complementizers, like e.g. *that* in English, may be required to introduce a complement clause. However, the conditions that govern the occurrence and omission of complementizers may vary from language to language and some languages -- although they have complement clauses -- may lack complementizers at all.
 
