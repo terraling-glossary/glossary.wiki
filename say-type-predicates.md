@@ -6,10 +6,9 @@ More precisely, a ***say*-type predicate** is a predicate that has all of the pr
 
 **(1)**
 
-a. Mary says **that John likes Peter.**
+a. *Mary says **that John likes Peter.***
 
-b. Mary says **John likes Peter.**
-
+b. *Mary says **John likes Peter.***
 
 Here are some notes on what we mean by `predicates selecting complement clauses', and how to test this for a given predicate:
 
@@ -21,16 +20,16 @@ Here are some notes on what we mean by `predicates selecting complement clauses'
 
 - It might be the case that the predicate also selects for other complements (see e.g. (2)). However, this is not relevant here.
 
-**(2)** Mary said two words.
+**(2)** *Mary said two words.*
 
 - To test whether a predicate selects complement clauses, you should pick examples in which none of the arguments in the complement clause refers to the subject of the matrix clause, i.e. to the individual that says something. For instance, (3) is not a good test case since *she* can be interpreted as referring to Mary.
 
-**(3)** Mary says that she smokes.
+**(3)** *Mary says that she smokes.*
 
 
 **(ii)** It should be possible to embed a complement clause that is **not a quotation**. That means that it should be relevant what the content of the complement clause is, rather than what form it has. Consider for instance the example in (4).
 
-**(4)** Mary says John likes Peter.
+**(4)** *Mary says John likes Peter.*
 
 **(5)**
 
@@ -42,9 +41,9 @@ If we talk about the form of the utterance of Mary, i.e. if the complement claus
 
 **(iii)** The predicate has the same meaning as English *say*. That means, broadly speaking, that the subject utters the content of the embedded clause. A crucial property of *say*-type predicates is that it does not matter for the meaning of the main clause whether the embedded clause is true or not. For instance, (6) does not tell us anything about whether John really likes Peter, just that Mary claimed it. Therefore, the entire sentence in (6) can be true even if it is not the case that John likes Peter (i.e. Mary is misinformed or lies). We can show this by considering discourses like (7): (7) is not contradictory, which shows that English *say* doesn't require the complement clause to be true. 
 
-**(6)** Mary says **that John likes Peter.**
+**(6)** *Mary says **that John likes Peter.***
 
-**(7)** Mary says that John likes Peter, but John absolutely hates Peter!
+**(7)** *Mary says that John likes Peter, but John absolutely hates Peter!*
 
 This suggests that *say* is not a factive predicate. For a detailed discussion of how to test whether a given predicate is factive, see the glossary entry on [factive predicates](). In general, a predicate does **not** count as a *say*-type predicate if it is factive. 
 
