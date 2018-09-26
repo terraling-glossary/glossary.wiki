@@ -2,7 +2,7 @@
 
 **Quotation** is the phenomenon that we can report the *form* of a linguistic expression. We will sometimes be interested in whether a complement clause of a predicate like *say* is a quotation or not; the following should help you to identify such quotations.
 
-With a verb like English *say*, we can convey the **content** of what someone said. This is always the case if we use a complementizer *that*: The sentence in (1) conveys the **content** of what Mary said. Crucially, for the sentence to be true, it does not matter which words Mary used to express this content. This means the sentence is true in all of the scenarios in (2).
+With a verb like English *say*, we can convey the **content** of what someone said. This is always the case if we use the complementizer *that*: The sentence in (1) conveys the **content** of what Mary said. Crucially, for the sentence to be true, it does not matter which words Mary used to express this content. This means the sentence is true in all of the scenarios in (2).
 
 **(1)**	 *Mary said that the pope lives in Rome.*
 
