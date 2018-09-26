@@ -26,7 +26,7 @@ Here are some notes on what we mean by 'predicates selecting complement clauses'
 
 **b.**	*Mary believes in a world without war.*
 
-- To test whether a predicate selects complement clauses, you should pick examples in which none of the arguments in the complement clause refers to the subject of the matrix clause, i.e. to the individual that holds the belief. For instance, (3) is not a good test case since *she* can be interpreted as referring to Mary.
+- To test whether a predicate selects complement clauses, you should pick examples in which none of the arguments in the complement clause refers to the subject of the main clause, i.e. to the individual that holds the belief. For instance, (3) is not a good test case since *she* can be interpreted as referring to Mary.
 
 **(3)** *Mary believes that she is sick.*
 
