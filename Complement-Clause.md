@@ -18,7 +18,7 @@ Subject clauses are also excluded. The sentence below does therefore **not** con
 
 **(3)** *[That Mary was in prison] amused the neighbors*.
 
-In some languages, complementizers, like e.g. *that* in English, may be required to introduce a complement clause. However, the distribution of complementizers may vary from language to language and some languages -- although they have complement clauses -- may lack complementizers at all.
+In some languages, complementizers, like e.g. *that* in English, may be required to introduce a complement clause. However, the conditions on the distribution of complementizers may vary from language to language and some languages -- although they have complement clauses -- may lack complementizers at all.
 
 The element that selects for the embedded clause may basically have any syntactic category and does not always have to be a verb, as in the sentences in (1). Consider for instance the example in (4), which illustrates a complement clause that is embedded under the noun *belief*.
 
