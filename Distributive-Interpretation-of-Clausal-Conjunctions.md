@@ -1,6 +1,6 @@
 We are interested in sentences that contain a [coordination](../wiki/Coordination) of two or more [complement clauses](https://github.com/terraling-glossary/glossary/wiki/Complement-Clause) with a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation). A **distributive conjunctive interpretation** is one of the possible readings of such coordinate structures. 
 
-To test whether a coordinate structure in a given language has a distributive conjunctive interpretation, we have to construct sentences with a **semantically plural expression** in subject position. Here, we describe how to test this interpretation for sentences where the subject is a [definite plural DP](../wiki/Definite-plural-DP) or a [coordination](../wiki/Coordination) of singular proper names. Some examples from English, with the plural expression in italics, are given in (1).
+To test whether a coordinate structure in a given language has a distributive conjunctive interpretation, we have to construct sentences with a **semantically plural expression** in subject position. Here, we describe how to test this interpretation for sentences where the subject is a [definite plural DP](http://test.terraling.com/groups/8/properties/624) or a [coordination](../wiki/Coordination) of singular proper names. Some examples from English, with the plural expression in italics, are given in (1).
 
 **(1)**  
 
