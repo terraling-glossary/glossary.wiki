@@ -146,7 +146,7 @@ If the predicate is factive, this discourse should be incoherent. So this test t
 
 ## More examples 
 
-- In Hebrew, some verbs are not factive by themselves, but if the embedded clause is modified by the nominalizer *ze*, the resulting construction is factive (Kastner 2015).
+A) In **Hebrew**, some verbs are not factive by themselves, but if the embedded clause is modified by the nominalizer *ze*, the resulting construction is factive (Kastner 2015).
 
 Since (13-a) is acceptable, the verb *hisbir* 'explained' is not factive by itself. The unacceptability of (13-b) shows that, when *ze* is added, the resulting construction satisfies condition (I) for factivity. To show that the construction is factive under our definition, condition (II) must be tested as well.
 
@@ -164,7 +164,7 @@ he explained ACC this COMP-the-building collapsed but he NEG really collapsed
 
 'He explained the fact that the building collapsed, but it didn't.'
 
-- In Korean, embedded clauses with the nominalizer *kes* usually satisfy at least condition I for factivity. This is shown by the unacceptability of (14-a) (but additional tests are needed to show that this construction also satisfies condition (II) of our definition). But when the "declarative marker" *ta* is added in the embedded clause, the resulting construction is no longer factive: (14-b) is acceptable (Shim & Ihsane 2015; Moulton & Bogal-Allbritten to appear):
+B) In **Korean**, embedded clauses with the nominalizer *kes* usually satisfy at least condition I for factivity. This is shown by the unacceptability of (14-a) (but additional tests are needed to show that this construction also satisfies condition (II) of our definition). But when the "declarative marker" *ta* is added in the embedded clause, the resulting construction is no longer factive: (14-b) is acceptable (Shim & Ihsane 2015; Moulton & Bogal-Allbritten to appear):
 
 **(14)** Korean (Moulton & Bogal-Allbritten to appear)
 
