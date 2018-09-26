@@ -65,6 +65,6 @@ SCENARIO:  Two detectives, Abe and Bert, are working on the same case independen
 
 ## Disambiguation
 
-It does not matter whether your test sentence is also true in other scenarios that are not of the kind described above, or whether it is ambiguous. All that matters is that it can be judged true in *some* scenarios of the kind described above. In the literature, the term "distributive interpretation" is sometimes used in a way that excludes coordinate structures that also have a non-distributive interpretation. Here, we are not using the term in that way.
+It does not matter whether your test sentence is also true in other scenarios that are not of the kind described above, or whether it is ambiguous. All that matters is that it can be judged true in *some* scenarios of the kind described above. In the literature, the term "distributive interpretation" is sometimes used in a way that excludes coordinate structures that also have a [non-distributive interpretation](https://github.com/terraling-glossary/glossary/wiki/Non-Distributive-Interpretation-of-Clausal-Conjunctions). Here, we are not using the term in that way.
 
 The term "distributive conjunctive interpretation" is also used for a certain type of reading that definite plurals, or coordinations of proper names, can have -- even if there is no other conjunction in the sentence. This is not the same thing as the kind of "distributive conjunctive interpretation" of *sentential coordination* that we are interested in here.
