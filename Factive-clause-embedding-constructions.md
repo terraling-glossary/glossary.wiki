@@ -26,7 +26,7 @@ Applied to the English verb *know*, (I) says that speakers will conclude (2-b) f
 
 **b.** *Mary is asleep.*
 
-To test condition (II), we first look at *negation*. Negation blocks many logical inferences: While one can infer (3-b) from (3-a), one cannot infer (4-b) from (4-a).
+To test condition (II), we first look at *negation*. Negation blocks many logical inferences: While (3-b) follows from (3-a), (4-b) doesn't follow from (4-a).
 
 **(3)**
 
@@ -40,7 +40,7 @@ To test condition (II), we first look at *negation*. Negation blocks many logica
 
 **b.** *John didn't eat a sandwich.*
 
-But importantly, the inference associated with *know*, however, is still present under negation: Speakers still infer (5-b) from (5-a).
+However, importantly, the inference associated with *know*, is still present under negation: (5-b) still follows from (5-a).
 
 **(5)**
 
