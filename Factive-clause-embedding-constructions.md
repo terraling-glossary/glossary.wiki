@@ -152,13 +152,13 @@ Since (13-a) is acceptable, the verb *hisbir* 'explained' is not factive by itse
 
 **(13)** Hebrew (Kastner 2015: 160)
 
-**a.** *hu hisbir [Å¡e-ha-binyan karas] aval hu lo be'emet karas*
+**a.** *hu hisbir [še-ha-binyan karas] aval hu lo be'emet karas*
 
 he explained COMP-the-building collapsed but he NEG really collapsed
 
 'He explained that the building collapsed, but it didn't.'
 
-**b.** *#hu hisbir et ze Å¡e-ha-binyan karas aval hu lo be'emet karas*
+**b.** *#hu hisbir et ze še-ha-binyan karas aval hu lo be'emet karas*
 
 he explained ACC this COMP-the-building collapsed but he NEG really collapsed
 
