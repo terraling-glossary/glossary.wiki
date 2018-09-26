@@ -2,7 +2,7 @@ It will sometimes be relevant for us whether your language has a predicate like 
 
 More precisely, a ***say*-type predicate** is a predicate that has all of the properties in (i) - (iii):
 
-**(i)** It selects **complement clauses**, i.e. structures that contain a verb and *all* of the verb's arguments. The English verb *say* selects complement clauses, as you can see in  (1).
+**(i)** It selects [complement clauses](https://github.com/terraling-glossary/glossary/wiki/Complement-Clause), i.e. structures that contain a verb and *all* of the verb's arguments. The English verb *say* selects complement clauses, as you can see in  (1).
 
 **(1)**
 
@@ -10,7 +10,7 @@ a. *Mary says **that John likes Peter.***
 
 b. *Mary says **John likes Peter.***
 
-Here are some notes on what we mean by `predicates selecting complement clauses', and how to test this for a given predicate:
+Here are some notes on what we mean by `predicates selecting [complement clauses](https://github.com/terraling-glossary/glossary/wiki/Complement-Clause)', and how to test this for a given predicate:
 
 - It does not matter whether the complement clause includes a complementizer, like *that* in (1a) or not, as in (1b). 
 
