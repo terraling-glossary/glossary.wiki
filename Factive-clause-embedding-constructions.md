@@ -172,7 +172,7 @@ B) In **Korean**, embedded clauses with the nominalizer *kes* usually satisfy at
 
 **a.** 
 
-*#Kibo-nun* *[Dana-ka* *i* *chayk-ul* *ilk-ess-nun* *kes-ul]* *mit-ess-ta,* *kulente* *sasil-un* *Dana-nun* *i* *chayk-ul* *ilk-ci* *anh-ass-ta.*
+*#Kibo-nun* *[Dana-ka* *i* *chayk-ul* ***ilk-ess-nun kes-ul**]* *mit-ess-ta,* *kulente* *sasil-un* *Dana-nun* *i* *chayk-ul* *ilk-ci* *anh-ass-ta.*
 
 Kibo-TOP Dana-NOM this book-ACC read-PST-ADN kes-ACC believe-PST-DEC but fact-TOP Dana-TOP this book-ACC read-NEG-PST-DEC
 
@@ -180,7 +180,7 @@ Kibo-TOP Dana-NOM this book-ACC read-PST-ADN kes-ACC believe-PST-DEC but fact-TO
 
 **b.** 
 
-*Kibo-nun [Dana-ka i chayk-ul ilk-ess-ta-nun kes-ul] mit-ess-ta, kulente sasil-un Dana-nun i chayk-ul ilk-ci anh-ass-ta.*
+*Kibo-nun [Dana-ka i chayk-ul **ilk-ess-ta-nun kes-ul**] mit-ess-ta, kulente sasil-un Dana-nun i chayk-ul ilk-ci anh-ass-ta.*
 
 Kibo-TOP Dana-NOM this book-ACC read-PST-DEC-ADN kes-ACC believe-PST-DEC but fact-TOP Dana-TOP this book-ACC read-NEG-PST-DEC
 
