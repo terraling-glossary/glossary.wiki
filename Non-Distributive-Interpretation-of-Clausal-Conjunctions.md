@@ -10,7 +10,7 @@ b. ***The women** said that [John was still at the party and Mary had already le
 
 c. ***Mary and Ann** believe that [a secret conspiracy rules the world and aliens are living among us]*.
 
-Note that we use the notion [definite plural DP](../wiki/Definite-plural-DP) in a semantic sense. So all of these categories could exist in a language that does not grammatically mark plural number or definiteness. If a coordinate structure is used as the subject, that coordinate structure should also have a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation).
+Note that we use the notion [definite plural DP](http://test.terraling.com/groups/8/properties/624) in the semantic sense. So the relevant examples also exist in languages that do not mark plural number or definiteness. If a coordinate structure is used as the subject, that coordinate structure should also have a [basic conjunctive interpretation](../wiki/Basic-conjunctive-interpretation).
 
 A sentence of the type described above allows for a non-distributive conjunctive interpretation of the clausal conjunction if it is true in a certain type of scenario, described below.
 
