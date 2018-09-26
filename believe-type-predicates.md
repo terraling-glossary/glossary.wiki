@@ -2,7 +2,7 @@ It will sometimes be relevant for us whether your language has a predicate like 
 
 More precisely, a ***believe*-type predicate** is a predicate that has both of the properties in (i)-(ii):
 
-**(i)** It selects **complement clauses**, i.e. structures that contain a verb and *all* of the verb's arguments. The English verb *believe* selects complement clauses, as you can see in (1).
+**(i)** It selects [complement clauses](https://github.com/terraling-glossary/glossary/wiki/Complement-Clause), i.e. structures that contain a verb and *all* of the verb's arguments. The English verb *believe* selects complement clauses, as you can see in (1).
 
 **(1)**
 
