@@ -58,16 +58,19 @@ Consider Situation Set II:
 The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situations 1 and 2, where Mary has the relevant attitude regarding both A and B. It is [inadequate](../wiki/Inadequate) in situation 3, where Mary doesn’t have the relevant attitude regarding B and also [inadequate](../wiki/Inadequate) in situation 4, where Mary doesn’t have the relevant attitude regarding both A and B.
 
 **(5)** Mary believes that John bought a dog and Bill bought a bird.
+
 [*C* Mary believes that [*A* John bought a dog] and [*B* Bill bought a bird.]].
 
 The conjunctive expression in (6) does not have a basic conjunctive interpretation: It is true not only in situations 1 and 2, but also in situation 3.
 
 **(6)** Mary believes that John bought a dog or Bill bought a bird.
+
 [*C* Mary believes that [*A* John bought a dog] or [*B* Bill bought a bird.]].
 
 The conjunctive expression in (7) does not have a basic conjunctive interpretation: It is true in situation 1, and inadequate not only in situations 3 and 4, but also in situation 2.
 
 **(7)** Mary believes that John bought a dog before Bill bought a bird.
+
 [*C* Mary believes that [*A* John bought a dog] before [*B* Bill bought a bird.]].
 
 
@@ -89,12 +92,12 @@ Consider Situation Set III:
 | SITUATION 2 | John smoked. John did not dance. |
 | SITUATION 3 | John did not smoke. John did not dance. |
 
-The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situation 1 and [inadequate](../wiki/Inadequate) in situations 2 and 3.
+The conjunctive expression in (8) has a **basic conjunctive interpretation**: It is true in situation 1 and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
 **(8)** John smoked and danced.  
 John [*C* [*A* smoked] and [*B* danced] ].
 
-The conjunctive expression in (6) does not have a **basic conjunctive interpretation**: It is true not only in situation 1, but also true in situation 2.
+The conjunctive expression in (9) does not have a **basic conjunctive interpretation**: It is true not only in situation 1, but also true in situation 2.
 
 **(9)** John smoked or danced.  
 John [*C* [*A* smoked] or [*B* danced] ].
@@ -122,12 +125,12 @@ Consider Situation Set IV:
 | SITUATION 2 | Mary is blond. John is brunette. |
 | SITUATION 3 | Mary is brunette. John is brunette. |
 
-The conjunctive expression in (7) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
+The conjunctive expression in (10) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
 **(10)** Mary and John are blond.  
 [*C* [*A* Mary ] and [*B* John ]] are blond.
 
-The conjunctive expression in (8) does not have a basic conjunctive interpretation: It is true in situation 1, but also in situation 2.
+The conjunctive expression in (11) does not have a basic conjunctive interpretation: It is true in situation 1, but also in situation 2.
 
 **(11)** Mary or John is blond.  
 [*C* [*A* Mary ] or [*B* John ]] is blond.
