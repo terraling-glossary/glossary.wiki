@@ -7,7 +7,7 @@
 
 **Basic conjunctive interpretation** is defined here case by case relative to conjunctive expressions containing two expressions A, B of the same semantic category. The definition can be extended to expressions with more than two expressions of the same semantic category by replacing all instances of ‘both’ by ‘all’.
 
-# 1 Sentences
+# 1     Matrix Clauses
 
 If the conjunctive expression (labelled ‘C’ in the examples) contains two matrix declarative sentences A, B, then this conjunctive expression has a basic conjunctive interpretation if and only if the following holds: 
 
@@ -39,9 +39,41 @@ The conjunctive expression in (4) does not have a basic conjunctive interpretati
 **(4)** Mary bought a house before John bought a car.  
 [*C* [*A* Mary bought a house] before [*B* John bought a car]].
 
-# 2 Predicates
+# 2	Complement Clauses
 
-If the conjunctive expression (labelled ‘C’ in the examples) contains two predicates of individuals, A, B, which both take the same number of arguments, then this conjunctive expression has a **basic conjunctive interpretation** if and only if the following holds: 
+If the conjunctive expression (labelled ‘C’ in the examples) contains two complement clauses A, B, then this conjunctive expression has a **basic conjunctive interpretation** if and only if the following holds:
+
+*The resulting sentence is true in all situations where the referent of the matrix subject has the relevant attitude towards both complement clauses A and B and is [inadequate](../wiki/Inadequate) in all situations where the referent of the matrix subject does either not have the relevant attitude towards A nor B or does not have the relevant attitude towards one of A and B.*
+
+## Examples
+Consider Situation Set II:
+
+| Situation Set II | | 
+| - | - | 
+| Situation 1 | Mary believes that John bought a dog yesterday at 1 pm. Mary believes that Bill bought a bird yesterday at 4 pm.| 
+| Situation 2 | Mary believes that John bought a dog yesterday at 4 pm. Mary believes that Bill bought a bird yesterday at 1 pm.| 
+| Situation 3 | Mary believes that John bought a dog yesterday at 1 pm. Mary believes that Bill bought a cow.| 
+| Situation 4 | Mary believes that John bought a tiger. Mary believes that Bill bought a cow.| 
+
+The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situations 1 and 2, where Mary has the relevant attitude regarding both A and B. It is [inadequate](../wiki/Inadequate) in situation 3, where Mary doesn’t have the relevant attitude regarding B and also [inadequate](../wiki/Inadequate) in situation 4, where Mary doesn’t have the relevant attitude regarding both A and B.
+
+**(5)** Mary believes that John bought a dog and Bill bought a bird.
+[*C* Mary believes that [*A* John bought a dog] and [*B* Bill bought a bird.]].
+
+The conjunctive expression in (6) does not have a basic conjunctive interpretation: It is true not only in situations 1 and 2, but also in situation 3.
+
+**(6)** Mary believes that John bought a dog or Bill bought a bird.
+[*C* Mary believes that [*A* John bought a dog] or [*B* Bill bought a bird.]].
+
+The conjunctive expression in (7) does not have a basic conjunctive interpretation: It is true in situation 1, and inadequate not only in situations 3 and 4, but also in situation 2.
+
+**(7)** Mary believes that John bought a dog before Bill bought a bird.
+[*C* Mary believes that [*A* John bought a dog] before [*B* Bill bought a bird.]].
+
+
+# 3     Predicates
+
+If the  conjunctive expression (labelled ‘C’ in the examples) contains two predicates of individuals, A, B, which both take the same number of arguments, then this conjunctive expression has a **basic conjunctive interpretation** if and only if the following holds: 
 
 *If all argument slots of the conjunctive expression are filled by singular, non-collective proper names (e.g. Mary), the resulting expression is true in each situation where both combining A with all its arguments and combining B with all its arguments yields a true statement.* 
 
@@ -49,9 +81,9 @@ If the conjunctive expression (labelled ‘C’ in the examples) contains two pr
 
 ## Examples
 
-Consider Situation Set II:
+Consider Situation Set III:
 
-| Situation Set II | |
+| Situation Set III | |
 | - | - | 
 | SITUATION 1 |  John smoked. John danced. |
 | SITUATION 2 | John smoked. John did not dance. |
@@ -59,15 +91,15 @@ Consider Situation Set II:
 
 The conjunctive expression in (5) has a **basic conjunctive interpretation**: It is true in situation 1 and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
-**(5)** John smoked and danced.  
+**(8)** John smoked and danced.  
 John [*C* [*A* smoked] and [*B* danced] ].
 
 The conjunctive expression in (6) does not have a **basic conjunctive interpretation**: It is true not only in situation 1, but also true in situation 2.
 
-**(6)** John smoked or danced.  
+**(9)** John smoked or danced.  
 John [*C* [*A* smoked] or [*B* danced] ].
 
-# 3 Individuals
+# 4     Individuals
 
 If the conjunctive expression (labelled ‘C’ in the examples) contains two individual-denoting expressions A, B (i.e. proper names of individuals or other phrases that refer to individuals), then it has a **basic conjunctive interpretation** if and only if the following holds: 
 
@@ -82,9 +114,9 @@ hold**.*
 
 ## Examples
 
-Consider Situation Set III:
+Consider Situation Set IV:
 
-| Situation Set III | | 
+| Situation Set IV | | 
 | - | - |
 | SITUATION 1 | Mary is blond. John is blond. |
 | SITUATION 2 | Mary is blond. John is brunette. |
@@ -92,30 +124,30 @@ Consider Situation Set III:
 
 The conjunctive expression in (7) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
-**(7)** Mary and John are blond.  
+**(10)** Mary and John are blond.  
 [*C* [*A* Mary ] and [*B* John ]] are blond.
 
 The conjunctive expression in (8) does not have a basic conjunctive interpretation: It is true in situation 1, but also in situation 2.
 
-**(8)** Mary or John is blond.  
+**(11)** Mary or John is blond.  
 [*C* [*A* Mary ] or [*B* John ]] is blond.
 
-Now consider Situation Set IV:
+Now consider Situation Set V:
 
-| Situation Set IV | |
+| Situation Set V | |
 | - | - | 
 | SITUATION 1 | Mary met with John in the park. |
 | SITUATION 2 | Mary met with Sue in the park. John stayed at home. |
 | SITUATION 3 | Mary stayed at home. John stayed at home. |
 
-The conjunctive expression in (9) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
+The conjunctive expression in (12) has a **basic conjunctive interpretation**: It is true in situation 1, and [inadequate](../wiki/Inadequate) in situations 2 and 3.
 
-**(9)**
+**(12)**
 [C [A Mary ] and [B John ]] met in the park.
 
-Now consider Situation Set V:
+Now consider Situation Set VI:
 
-| Situation Set V | |
+| Situation Set VI | |
 | - | - |
 | SITUATION 1 | Mary earned 1000 euros. John earned 1000 euros. |
 | SITUATION 2 | Mary and John work together. They were paid 1000 euros in their joint account. |
@@ -123,12 +155,12 @@ Now consider Situation Set V:
 | SITUATION 4 | Mary earned 1000 euros. John, who does not know Mary, didn’t earn anything. |
 | SITUATION 5 | Mary earned 500 euros. John earned 200 euros. |
 
-The conjunctive expression in (10) has a **basic conjunctive interpretation**. It is true in situations 1, 2 and 3 in (11), and [inadequate](../wiki/Inadequate) in situations 4 and 5.
+The conjunctive expression in (13) has a **basic conjunctive interpretation**. It is true in situations 1, 2 and 3 , and [inadequate](../wiki/Inadequate) in situations 4 and 5.
 
-**(10)** Mary and John earned 1000 euros.  
+**(13)** Mary and John earned 1000 euros.  
 [*C* [*A* Mary ] and [*B* John ]] earned 1000 euros.
 
-The conjunctive expression in (11) doesn’t have a **basic conjunctive interpretation**. It is true in situations 1 and 4 in (12) and [inadequate](../wiki/Inadequate) in situations 2, 3 and 5.
+The conjunctive expression in (14) doesn’t have a **basic conjunctive interpretation**. It is true in situations 1 and 4  and [inadequate](../wiki/Inadequate) in situations 2, 3 and 5.
 
-**(11)** Mary or John earned 1000 euros.  
+**(14)** Mary or John earned 1000 euros.  
 [*C* [*A* Mary ] or [*B* John ]] earned 1000 euros.
